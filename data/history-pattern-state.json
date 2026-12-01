@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29 21:41:41",
+  "generatedAt": "2026-12-01 04:13:31",
   "items": [
     {
       "source": "am",
@@ -1128,7 +1128,7 @@
             "year": "2026",
             "start": 316,
             "end": 320,
-            "count": 9,
+            "count": 10,
             "nums": [
               "03",
               "05",
@@ -1137,6 +1137,7 @@
               "21",
               "26",
               "38",
+              "40",
               "49"
             ],
             "covered": true
@@ -1195,112 +1196,112 @@
       "exact": false,
       "method": "rolling-before-window-exact-or-greedy-49c8",
       "validationMode": "rolling-before-window",
-      "computedAt": "2026-11-29 21:41:41",
+      "computedAt": "2026-12-01 04:13:31",
       "latestDraw": {
-        "issue": 333,
-        "date": "2026-11-29",
+        "issue": 334,
+        "date": "2026-11-30",
         "year": "2026",
         "balls": [
           {
             "index": 0,
-            "numberText": "08",
-            "zodiac": "猪",
-            "color": "red",
-            "colorName": "红"
+            "numberText": "14",
+            "zodiac": "蛇",
+            "color": "blue",
+            "colorName": "蓝"
           },
           {
             "index": 1,
-            "numberText": "15",
-            "zodiac": "龙",
+            "numberText": "28",
+            "zodiac": "兔",
+            "color": "green",
+            "colorName": "绿"
+          },
+          {
+            "index": 2,
+            "numberText": "41",
+            "zodiac": "虎",
             "color": "blue",
             "colorName": "蓝"
           },
           {
-            "index": 2,
-            "numberText": "19",
-            "zodiac": "鼠",
+            "index": 3,
+            "numberText": "20",
+            "zodiac": "猪",
+            "color": "blue",
+            "colorName": "蓝"
+          },
+          {
+            "index": 4,
+            "numberText": "45",
+            "zodiac": "狗",
             "color": "red",
             "colorName": "红"
           },
           {
-            "index": 3,
-            "numberText": "33",
-            "zodiac": "狗",
-            "color": "green",
-            "colorName": "绿"
-          },
-          {
-            "index": 4,
-            "numberText": "37",
-            "zodiac": "马",
-            "color": "blue",
-            "colorName": "蓝"
-          },
-          {
             "index": 5,
-            "numberText": "06",
-            "zodiac": "牛",
-            "color": "green",
-            "colorName": "绿"
+            "numberText": "29",
+            "zodiac": "虎",
+            "color": "red",
+            "colorName": "红"
           },
           {
             "index": 6,
-            "numberText": "43",
-            "zodiac": "鼠",
-            "color": "green",
-            "colorName": "绿"
+            "numberText": "24",
+            "zodiac": "羊",
+            "color": "red",
+            "colorName": "红"
           }
         ],
         "regular": [
           {
             "index": 0,
-            "numberText": "08",
-            "zodiac": "猪",
-            "color": "red",
-            "colorName": "红"
+            "numberText": "14",
+            "zodiac": "蛇",
+            "color": "blue",
+            "colorName": "蓝"
           },
           {
             "index": 1,
-            "numberText": "15",
-            "zodiac": "龙",
+            "numberText": "28",
+            "zodiac": "兔",
+            "color": "green",
+            "colorName": "绿"
+          },
+          {
+            "index": 2,
+            "numberText": "41",
+            "zodiac": "虎",
             "color": "blue",
             "colorName": "蓝"
           },
           {
-            "index": 2,
-            "numberText": "19",
-            "zodiac": "鼠",
+            "index": 3,
+            "numberText": "20",
+            "zodiac": "猪",
+            "color": "blue",
+            "colorName": "蓝"
+          },
+          {
+            "index": 4,
+            "numberText": "45",
+            "zodiac": "狗",
             "color": "red",
             "colorName": "红"
           },
           {
-            "index": 3,
-            "numberText": "33",
-            "zodiac": "狗",
-            "color": "green",
-            "colorName": "绿"
-          },
-          {
-            "index": 4,
-            "numberText": "37",
-            "zodiac": "马",
-            "color": "blue",
-            "colorName": "蓝"
-          },
-          {
             "index": 5,
-            "numberText": "06",
-            "zodiac": "牛",
-            "color": "green",
-            "colorName": "绿"
+            "numberText": "29",
+            "zodiac": "虎",
+            "color": "red",
+            "colorName": "红"
           }
         ],
         "special": {
           "index": 6,
-          "numberText": "43",
-          "zodiac": "鼠",
-          "color": "green",
-          "colorName": "绿"
+          "numberText": "24",
+          "zodiac": "羊",
+          "color": "red",
+          "colorName": "红"
         }
       },
       "yearPools": [
@@ -1328,7 +1329,7 @@
         "year": "2026",
         "start": 331,
         "end": 335,
-        "count": 3,
+        "count": 4,
         "expected": 5,
         "covered": false,
         "pool": [
@@ -1374,6 +1375,11 @@
             "issue": 333,
             "date": "2026-11-29",
             "num": "43"
+          },
+          {
+            "issue": 334,
+            "date": "2026-11-30",
+            "num": "24"
           }
         ]
       },
@@ -3360,7 +3366,7 @@
           "year": "2026",
           "start": 316,
           "end": 320,
-          "count": 9,
+          "count": 10,
           "nums": [
             "03",
             "05",
@@ -3369,6 +3375,7 @@
             "21",
             "26",
             "38",
+            "40",
             "49"
           ],
           "pool": [
@@ -5424,7 +5431,7 @@
           "year": "2026",
           "start": 316,
           "end": 320,
-          "count": 9,
+          "count": 10,
           "nums": [
             "03",
             "05",
@@ -5433,6 +5440,7 @@
             "21",
             "26",
             "38",
+            "40",
             "49"
           ],
           "pool": [
@@ -13297,7 +13305,7 @@
             "year": "2026",
             "start": 316,
             "end": 320,
-            "count": 9,
+            "count": 10,
             "nums": [
               "03",
               "05",
@@ -13306,6 +13314,7 @@
               "21",
               "26",
               "38",
+              "40",
               "49"
             ],
             "covered": true
@@ -14844,112 +14853,112 @@
       "exact": false,
       "method": "rolling-before-window-exact-or-greedy-49c8",
       "validationMode": "rolling-before-window",
-      "computedAt": "2026-11-29 21:41:41",
+      "computedAt": "2026-12-01 04:13:31",
       "latestDraw": {
-        "issue": 333,
-        "date": "2026-11-29",
+        "issue": 334,
+        "date": "2026-11-30",
         "year": "2026",
         "balls": [
           {
             "index": 0,
-            "numberText": "08",
-            "zodiac": "猪",
-            "color": "red",
-            "colorName": "红"
+            "numberText": "14",
+            "zodiac": "蛇",
+            "color": "blue",
+            "colorName": "蓝"
           },
           {
             "index": 1,
-            "numberText": "15",
-            "zodiac": "龙",
+            "numberText": "28",
+            "zodiac": "兔",
+            "color": "green",
+            "colorName": "绿"
+          },
+          {
+            "index": 2,
+            "numberText": "41",
+            "zodiac": "虎",
             "color": "blue",
             "colorName": "蓝"
           },
           {
-            "index": 2,
-            "numberText": "19",
-            "zodiac": "鼠",
+            "index": 3,
+            "numberText": "20",
+            "zodiac": "猪",
+            "color": "blue",
+            "colorName": "蓝"
+          },
+          {
+            "index": 4,
+            "numberText": "45",
+            "zodiac": "狗",
             "color": "red",
             "colorName": "红"
           },
           {
-            "index": 3,
-            "numberText": "33",
-            "zodiac": "狗",
-            "color": "green",
-            "colorName": "绿"
-          },
-          {
-            "index": 4,
-            "numberText": "37",
-            "zodiac": "马",
-            "color": "blue",
-            "colorName": "蓝"
-          },
-          {
             "index": 5,
-            "numberText": "06",
-            "zodiac": "牛",
-            "color": "green",
-            "colorName": "绿"
+            "numberText": "29",
+            "zodiac": "虎",
+            "color": "red",
+            "colorName": "红"
           },
           {
             "index": 6,
-            "numberText": "43",
-            "zodiac": "鼠",
-            "color": "green",
-            "colorName": "绿"
+            "numberText": "24",
+            "zodiac": "羊",
+            "color": "red",
+            "colorName": "红"
           }
         ],
         "regular": [
           {
             "index": 0,
-            "numberText": "08",
-            "zodiac": "猪",
-            "color": "red",
-            "colorName": "红"
+            "numberText": "14",
+            "zodiac": "蛇",
+            "color": "blue",
+            "colorName": "蓝"
           },
           {
             "index": 1,
-            "numberText": "15",
-            "zodiac": "龙",
+            "numberText": "28",
+            "zodiac": "兔",
+            "color": "green",
+            "colorName": "绿"
+          },
+          {
+            "index": 2,
+            "numberText": "41",
+            "zodiac": "虎",
             "color": "blue",
             "colorName": "蓝"
           },
           {
-            "index": 2,
-            "numberText": "19",
-            "zodiac": "鼠",
+            "index": 3,
+            "numberText": "20",
+            "zodiac": "猪",
+            "color": "blue",
+            "colorName": "蓝"
+          },
+          {
+            "index": 4,
+            "numberText": "45",
+            "zodiac": "狗",
             "color": "red",
             "colorName": "红"
           },
           {
-            "index": 3,
-            "numberText": "33",
-            "zodiac": "狗",
-            "color": "green",
-            "colorName": "绿"
-          },
-          {
-            "index": 4,
-            "numberText": "37",
-            "zodiac": "马",
-            "color": "blue",
-            "colorName": "蓝"
-          },
-          {
             "index": 5,
-            "numberText": "06",
-            "zodiac": "牛",
-            "color": "green",
-            "colorName": "绿"
+            "numberText": "29",
+            "zodiac": "虎",
+            "color": "red",
+            "colorName": "红"
           }
         ],
         "special": {
           "index": 6,
-          "numberText": "43",
-          "zodiac": "鼠",
-          "color": "green",
-          "colorName": "绿"
+          "numberText": "24",
+          "zodiac": "羊",
+          "color": "red",
+          "colorName": "红"
         }
       },
       "yearPools": [
@@ -15091,7 +15100,7 @@
         "year": "2026",
         "start": 331,
         "end": 335,
-        "count": 3,
+        "count": 4,
         "expected": 5,
         "covered": false,
         "pool": [
@@ -15137,6 +15146,11 @@
             "issue": 333,
             "date": "2026-11-29",
             "num": "43"
+          },
+          {
+            "issue": 334,
+            "date": "2026-11-30",
+            "num": "24"
           }
         ]
       },
@@ -28859,7 +28873,7 @@
           "year": "2026",
           "start": 316,
           "end": 320,
-          "count": 9,
+          "count": 10,
           "nums": [
             "03",
             "05",
@@ -28868,6 +28882,7 @@
             "21",
             "26",
             "38",
+            "40",
             "49"
           ],
           "pool": [
@@ -42664,7 +42679,7 @@
           "year": "2026",
           "start": 316,
           "end": 320,
-          "count": 9,
+          "count": 10,
           "nums": [
             "03",
             "05",
@@ -42673,6 +42688,7 @@
             "21",
             "26",
             "38",
+            "40",
             "49"
           ],
           "pool": [
@@ -47113,7 +47129,7 @@
       "exact": true,
       "method": "rolling-before-window-exact-or-greedy-49c8",
       "validationMode": "rolling-before-window",
-      "computedAt": "2026-11-29 21:41:41",
+      "computedAt": "2026-12-01 04:13:31",
       "latestDraw": {
         "issue": 125,
         "date": "2026-11-28",
@@ -51641,7 +51657,7 @@
       "exact": false,
       "method": "rolling-before-window-exact-or-greedy-49c8",
       "validationMode": "rolling-before-window",
-      "computedAt": "2026-11-29 21:41:41",
+      "computedAt": "2026-12-01 04:13:31",
       "latestDraw": {
         "issue": 125,
         "date": "2026-11-28",
