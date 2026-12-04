@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04 21:40:25",
+  "generatedAt": "2026-12-04 21:47:25",
   "items": [
     {
       "source": "am",
@@ -1213,7 +1213,7 @@
       "exact": false,
       "method": "rolling-before-window-exact-or-greedy-49c8",
       "validationMode": "rolling-before-window",
-      "computedAt": "2026-12-04 21:40:25",
+      "computedAt": "2026-12-04 21:47:25",
       "latestDraw": {
         "issue": 338,
         "date": "2026-12-04",
@@ -14958,7 +14958,7 @@
       "exact": false,
       "method": "rolling-before-window-exact-or-greedy-49c8",
       "validationMode": "rolling-before-window",
-      "computedAt": "2026-12-04 21:40:25",
+      "computedAt": "2026-12-04 21:47:25",
       "latestDraw": {
         "issue": 338,
         "date": "2026-12-04",
@@ -47312,7 +47312,7 @@
       "exact": true,
       "method": "rolling-before-window-exact-or-greedy-49c8",
       "validationMode": "rolling-before-window",
-      "computedAt": "2026-12-04 21:40:25",
+      "computedAt": "2026-12-04 21:47:25",
       "latestDraw": {
         "issue": 127,
         "date": "2026-12-03",
@@ -51789,7 +51789,7 @@
       "exact": false,
       "method": "rolling-before-window-exact-or-greedy-49c8",
       "validationMode": "rolling-before-window",
-      "computedAt": "2026-12-04 21:40:25",
+      "computedAt": "2026-12-04 21:47:25",
       "latestDraw": {
         "issue": 127,
         "date": "2026-12-03",
