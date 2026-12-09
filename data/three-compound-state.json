@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09 00:20:34",
+  "generatedAt": "2026-12-09 00:27:27",
   "items": [
     {
       "source": "am",
       "year": "2026",
       "latestIssue": 342,
-      "computedAt": "2026-12-09 00:20:34",
-      "status": "changed",
+      "computedAt": "2026-12-09 00:27:27",
+      "status": "cached",
       "pools": [
         {
           "poolSize": 5,
@@ -1188,7 +1188,7 @@
           "healthStatus": "downrank-observe",
           "healthReason": "recent-coverage-below-year",
           "computedBy": "python-local-search",
-          "status": "no-change",
+          "status": "cached",
           "changeTime": "2026-09-16 17:46:30",
           "changeHistory": [
             {
@@ -3562,7 +3562,7 @@
           "healthStatus": "downrank-observe",
           "healthReason": "two-completed-window-misses",
           "computedBy": "python-local-search",
-          "status": "no-change",
+          "status": "cached",
           "changeTime": "2026-11-28 21:21:31",
           "changeHistory": [
             {
@@ -6283,7 +6283,7 @@
           "healthStatus": "downrank-observe",
           "healthReason": "two-completed-window-misses",
           "computedBy": "python-local-search",
-          "status": "no-change",
+          "status": "cached",
           "changeTime": "2026-11-18 21:36:48",
           "changeHistory": [
             {
@@ -9342,7 +9342,7 @@
           "healthStatus": "downrank-observe",
           "healthReason": "recent-coverage-below-year",
           "computedBy": "python-local-search",
-          "status": "changed",
+          "status": "cached",
           "changeTime": "2026-12-09 00:20:34",
           "changeHistory": [
             {
@@ -14469,7 +14469,7 @@
             "42"
           ],
           "computedBy": "python-local-search",
-          "status": "no-change",
+          "status": "cached",
           "changeTime": "2026-09-25 18:06:39",
           "changeHistory": [
             {
@@ -20089,7 +20089,7 @@
             "42"
           ],
           "computedBy": "python-local-search",
-          "status": "no-change",
+          "status": "cached",
           "changeTime": "2026-08-18 14:17:44",
           "changeHistory": [
             {
@@ -25423,7 +25423,7 @@
             "42"
           ],
           "computedBy": "python-local-search",
-          "status": "no-change",
+          "status": "cached",
           "changeTime": "2026-09-16 17:46:30",
           "changeHistory": [
             {
@@ -33497,7 +33497,7 @@
             "46"
           ],
           "computedBy": "python-local-search",
-          "status": "no-change",
+          "status": "cached",
           "changeTime": "2026-09-19 16:55:22",
           "changeHistory": [
             {
@@ -34985,8 +34985,8 @@
       "source": "hk",
       "year": "2026",
       "latestIssue": 129,
-      "computedAt": "2026-12-09 00:20:34",
-      "status": "changed",
+      "computedAt": "2026-12-09 00:27:27",
+      "status": "cached",
       "pools": [
         {
           "poolSize": 5,
@@ -35463,7 +35463,7 @@
           "healthStatus": "downrank-observe",
           "healthReason": "two-completed-window-misses",
           "computedBy": "python-local-search",
-          "status": "changed",
+          "status": "cached",
           "changeTime": "2026-12-09 00:20:34",
           "changeHistory": [
             {
@@ -37050,7 +37050,7 @@
           "healthStatus": "downrank-observe",
           "healthReason": "two-completed-window-misses",
           "computedBy": "python-local-search",
-          "status": "changed",
+          "status": "cached",
           "changeTime": "2026-12-09 00:20:34",
           "changeHistory": [
             {
@@ -38804,7 +38804,7 @@
           "healthStatus": "downrank-observe",
           "healthReason": "recent-coverage-below-year",
           "computedBy": "python-local-search",
-          "status": "changed",
+          "status": "cached",
           "changeTime": "2026-12-09 00:20:34",
           "changeHistory": [
             {
@@ -40716,7 +40716,7 @@
           "healthStatus": "downrank-observe",
           "healthReason": "recent-coverage-below-year",
           "computedBy": "python-local-search",
-          "status": "changed",
+          "status": "cached",
           "changeTime": "2026-12-09 00:20:34",
           "changeHistory": [
             {
@@ -43645,7 +43645,7 @@
             "14"
           ],
           "computedBy": "python-local-search",
-          "status": "no-change",
+          "status": "cached",
           "changeTime": "2026-11-28 21:21:31",
           "changeHistory": [
             {
@@ -46419,7 +46419,7 @@
             "45"
           ],
           "computedBy": "python-local-search",
-          "status": "changed",
+          "status": "cached",
           "changeTime": "2026-12-09 00:20:34",
           "changeHistory": [
             {
@@ -48641,7 +48641,7 @@
             "45"
           ],
           "computedBy": "python-local-search",
-          "status": "no-change",
+          "status": "cached",
           "changeTime": "2026-08-01 14:48:41",
           "changeHistory": [
             {
@@ -51764,7 +51764,7 @@
             "42"
           ],
           "computedBy": "python-local-search",
-          "status": "changed",
+          "status": "cached",
           "changeTime": "2026-12-09 00:20:34",
           "changeHistory": [
             {
