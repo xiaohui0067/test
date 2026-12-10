@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09 00:39:56",
+  "generatedAt": "2026-12-10 04:35:57",
   "items": [
     {
       "source": "am",
       "year": "2026",
-      "latestIssue": 342,
-      "computedAt": "2026-12-09 00:39:56",
-      "status": "cached",
+      "latestIssue": 343,
+      "computedAt": "2026-12-10 04:35:57",
+      "status": "changed",
       "pools": [
         {
           "poolSize": 5,
@@ -1122,7 +1122,7 @@
             {
               "start": 326,
               "end": 330,
-              "count": 8,
+              "count": 9,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -1164,7 +1164,7 @@
             {
               "start": 341,
               "end": 345,
-              "count": 2,
+              "count": 3,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -1188,7 +1188,7 @@
           "healthStatus": "downrank-observe",
           "healthReason": "recent-coverage-below-year",
           "computedBy": "python-local-search",
-          "status": "cached",
+          "status": "no-change",
           "changeTime": "2026-09-16 17:46:30",
           "changeHistory": [
             {
@@ -3492,7 +3492,7 @@
             {
               "start": 326,
               "end": 330,
-              "count": 8,
+              "count": 9,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -3537,7 +3537,7 @@
             {
               "start": 341,
               "end": 345,
-              "count": 2,
+              "count": 3,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -3562,7 +3562,7 @@
           "healthStatus": "downrank-observe",
           "healthReason": "two-completed-window-misses",
           "computedBy": "python-local-search",
-          "status": "cached",
+          "status": "no-change",
           "changeTime": "2026-11-28 21:21:31",
           "changeHistory": [
             {
@@ -6209,7 +6209,7 @@
             {
               "start": 326,
               "end": 330,
-              "count": 8,
+              "count": 9,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -6257,7 +6257,7 @@
             {
               "start": 341,
               "end": 345,
-              "count": 2,
+              "count": 3,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -6283,7 +6283,7 @@
           "healthStatus": "downrank-observe",
           "healthReason": "two-completed-window-misses",
           "computedBy": "python-local-search",
-          "status": "cached",
+          "status": "no-change",
           "changeTime": "2026-11-18 21:36:48",
           "changeHistory": [
             {
@@ -7610,13 +7610,13 @@
           "poolSize": 8,
           "pool": [
             "02",
-            "17",
-            "18",
-            "31",
-            "32",
+            "13",
+            "21",
+            "37",
             "38",
-            "42",
-            "46"
+            "44",
+            "45",
+            "48"
           ],
           "windows": [
             {
@@ -9264,7 +9264,7 @@
             {
               "start": 326,
               "end": 330,
-              "count": 8,
+              "count": 9,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -9315,7 +9315,7 @@
             {
               "start": 341,
               "end": 345,
-              "count": 2,
+              "count": 3,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -9342,9 +9342,60 @@
           "healthStatus": "downrank-observe",
           "healthReason": "recent-coverage-below-year",
           "computedBy": "python-local-search",
-          "status": "cached",
-          "changeTime": "2026-12-09 00:20:34",
+          "status": "changed",
+          "changeTime": "2026-12-10 04:35:57",
           "changeHistory": [
+            {
+              "changedAt": "2026-12-10 04:35:57",
+              "issue": 343,
+              "beforePool": [
+                "02",
+                "17",
+                "18",
+                "31",
+                "32",
+                "38",
+                "42",
+                "46"
+              ],
+              "afterPool": [
+                "02",
+                "13",
+                "21",
+                "37",
+                "38",
+                "44",
+                "45",
+                "48"
+              ],
+              "beforeCovered": 44,
+              "afterCovered": 44,
+              "beforeHitRate": 64.71,
+              "afterHitRate": 64.71,
+              "kept": [
+                "02",
+                "38"
+              ],
+              "added": [
+                "13",
+                "21",
+                "37",
+                "44",
+                "45",
+                "48"
+              ],
+              "removed": [
+                "17",
+                "18",
+                "31",
+                "32",
+                "42",
+                "46"
+              ],
+              "changeCount": 12,
+              "changeLevel": "rebuild",
+              "reason": "better-completed-window-coverage-pool"
+            },
             {
               "changedAt": "2026-12-09 00:20:34",
               "issue": 342,
@@ -10699,49 +10750,6 @@
               "changeCount": 0,
               "changeLevel": "stable",
               "reason": "better-completed-window-coverage-pool"
-            },
-            {
-              "changedAt": "2026-11-02 22:30:59",
-              "issue": 306,
-              "beforePool": [
-                "12",
-                "17",
-                "22",
-                "24",
-                "28",
-                "31",
-                "34",
-                "42"
-              ],
-              "afterPool": [
-                "12",
-                "17",
-                "22",
-                "24",
-                "28",
-                "31",
-                "34",
-                "42"
-              ],
-              "beforeCovered": 42,
-              "afterCovered": 43,
-              "beforeHitRate": 68.85,
-              "afterHitRate": 70.49,
-              "kept": [
-                "12",
-                "17",
-                "22",
-                "24",
-                "28",
-                "31",
-                "34",
-                "42"
-              ],
-              "added": [],
-              "removed": [],
-              "changeCount": 0,
-              "changeLevel": "stable",
-              "reason": "better-completed-window-coverage-pool"
             }
           ]
         }
@@ -11732,7 +11740,7 @@
             {
               "start": 326,
               "end": 330,
-              "count": 8,
+              "count": 9,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -11774,7 +11782,7 @@
             {
               "start": 341,
               "end": 345,
-              "count": 2,
+              "count": 3,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -12772,7 +12780,7 @@
             {
               "start": 326,
               "end": 330,
-              "count": 8,
+              "count": 9,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -12814,7 +12822,7 @@
             {
               "start": 341,
               "end": 345,
-              "count": 2,
+              "count": 3,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -14280,7 +14288,7 @@
             {
               "start": 326,
               "end": 330,
-              "count": 48,
+              "count": 49,
               "hits": [
                 {
                   "issue": 328,
@@ -14351,7 +14359,7 @@
             {
               "start": 341,
               "end": 345,
-              "count": 42,
+              "count": 43,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -14469,7 +14477,7 @@
             "42"
           ],
           "computedBy": "python-local-search",
-          "status": "cached",
+          "status": "no-change",
           "changeTime": "2026-09-25 18:06:39",
           "changeHistory": [
             {
@@ -16726,7 +16734,7 @@
             {
               "start": 326,
               "end": 330,
-              "count": 8,
+              "count": 9,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -16771,7 +16779,7 @@
             {
               "start": 341,
               "end": 345,
-              "count": 2,
+              "count": 3,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -17931,7 +17939,7 @@
             {
               "start": 326,
               "end": 330,
-              "count": 8,
+              "count": 9,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -17976,7 +17984,7 @@
             {
               "start": 341,
               "end": 345,
-              "count": 2,
+              "count": 3,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -19831,7 +19839,7 @@
             {
               "start": 326,
               "end": 330,
-              "count": 48,
+              "count": 49,
               "hits": [
                 {
                   "issue": 328,
@@ -19914,7 +19922,7 @@
             {
               "start": 341,
               "end": 345,
-              "count": 42,
+              "count": 43,
               "hits": [
                 {
                   "issue": 341,
@@ -20089,7 +20097,7 @@
             "42"
           ],
           "computedBy": "python-local-search",
-          "status": "cached",
+          "status": "no-change",
           "changeTime": "2026-08-18 14:17:44",
           "changeHistory": [
             {
@@ -21508,7 +21516,7 @@
             {
               "start": 326,
               "end": 330,
-              "count": 8,
+              "count": 9,
               "hits": [
                 {
                   "issue": 326,
@@ -21567,7 +21575,7 @@
             {
               "start": 341,
               "end": 345,
-              "count": 2,
+              "count": 3,
               "hits": [
                 {
                   "issue": 341,
@@ -22808,7 +22816,7 @@
             {
               "start": 326,
               "end": 330,
-              "count": 8,
+              "count": 9,
               "hits": [
                 {
                   "issue": 326,
@@ -22867,7 +22875,7 @@
             {
               "start": 341,
               "end": 345,
-              "count": 2,
+              "count": 3,
               "hits": [
                 {
                   "issue": 341,
@@ -25097,7 +25105,7 @@
             {
               "start": 326,
               "end": 330,
-              "count": 48,
+              "count": 49,
               "hits": [
                 {
                   "issue": 326,
@@ -25185,7 +25193,7 @@
             {
               "start": 341,
               "end": 345,
-              "count": 42,
+              "count": 43,
               "hits": [
                 {
                   "issue": 341,
@@ -25423,7 +25431,7 @@
             "42"
           ],
           "computedBy": "python-local-search",
-          "status": "cached",
+          "status": "no-change",
           "changeTime": "2026-09-16 17:46:30",
           "changeHistory": [
             {
@@ -28387,7 +28395,7 @@
             {
               "start": 326,
               "end": 330,
-              "count": 8,
+              "count": 9,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -28448,7 +28456,7 @@
             {
               "start": 341,
               "end": 345,
-              "count": 2,
+              "count": 3,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -30030,7 +30038,7 @@
             {
               "start": 326,
               "end": 330,
-              "count": 8,
+              "count": 9,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -30091,7 +30099,7 @@
             {
               "start": 341,
               "end": 345,
-              "count": 2,
+              "count": 3,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -33097,7 +33105,7 @@
             {
               "start": 326,
               "end": 330,
-              "count": 48,
+              "count": 49,
               "hits": [
                 {
                   "issue": 327,
@@ -33251,7 +33259,7 @@
             {
               "start": 341,
               "end": 345,
-              "count": 42,
+              "count": 43,
               "hits": [
                 {
                   "issue": 341,
@@ -33474,8 +33482,10 @@
           "historyCurrentMiss": 0,
           "historyMaxMiss": 0,
           "historyHitDraws": 222,
-          "intersection": [],
-          "intersectionCount": 0,
+          "intersection": [
+            "48"
+          ],
+          "intersectionCount": 1,
           "crossYearOnly": [
             "11",
             "15",
@@ -33483,21 +33493,19 @@
             "25",
             "30",
             "36",
-            "43",
-            "48"
+            "43"
           ],
           "yearOnly": [
             "02",
-            "17",
-            "18",
-            "31",
-            "32",
+            "13",
+            "21",
+            "37",
             "38",
-            "42",
-            "46"
+            "44",
+            "45"
           ],
           "computedBy": "python-local-search",
-          "status": "cached",
+          "status": "no-change",
           "changeTime": "2026-09-19 16:55:22",
           "changeHistory": [
             {
@@ -34985,7 +34993,7 @@
       "source": "hk",
       "year": "2026",
       "latestIssue": 129,
-      "computedAt": "2026-12-09 00:39:56",
+      "computedAt": "2026-12-10 04:35:57",
       "status": "cached",
       "pools": [
         {
