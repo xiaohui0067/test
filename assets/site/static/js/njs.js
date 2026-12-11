@@ -1,3 +1,8 @@
+// 挑码助手、返回官网。改地址只改这里。先隐藏时把 HISTORY_SHOW_JUMP_LINKS 改为 false。
+var HISTORY_SHOW_JUMP_LINKS = false;
+var HISTORY_LINK_ASSISTANT = '/Assistant/0149kj.app';
+var HISTORY_LINK_HOME = 'https://0149-wang-1.app:2026/0149.app#0149';
+
 function toggleCgiFootMore() {
     var menuDialog = document.querySelector(".menuDialog");
     if (menuDialog) {
@@ -14,126 +19,273 @@ function historyBack() {
     }
 }
 
+var HISTORY_ZODIAC_OPTIONS = ['鼠', '牛', '虎', '兔', '龙', '蛇', '马', '羊', '猴', '鸡', '狗', '猪'];
+var HISTORY_POULTRY = { '牛': 1, '马': 1, '羊': 1, '鸡': 1, '狗': 1, '猪': 1 };
+var HISTORY_WAVE_NUMBERS = {
+    red: [1, 2, 7, 8, 12, 13, 18, 19, 23, 24, 29, 30, 34, 35, 40, 45, 46],
+    blue: [3, 4, 9, 10, 14, 15, 20, 25, 26, 31, 36, 37, 41, 42, 47, 48],
+    green: [5, 6, 11, 16, 17, 21, 22, 27, 28, 32, 33, 38, 39, 43, 44, 49]
+};
+
+function historyChip(kind, value, label) {
+    return '<li><div data-kind="' + kind + '" data-value="' + value + '" class="position_superior choose_filter">' + label + '</div></li>';
+}
+
+function historyGrid(cols, itemsHtml) {
+    return '<ul class="choice-input filter-grid filter-grid--' + cols + ' clearfix">' + itemsHtml + '</ul>';
+}
+
+function historyLine(title, cols, itemsHtml) {
+    return '<dl class="filter-line clearfix"><h3>' + title + '</h3>' + historyGrid(cols, itemsHtml) + '</dl>';
+}
+
+function codeFilterRow() {
+    return '<dl class="code-row clearfix"><h3>码数</h3><ul class="choice-input clearfix">'
+        + '<li class="code-input"><input type="text" id="codeInput" placeholder="如 31,46,04" autocomplete="off"></li>'
+        + '</ul></dl>';
+}
+
+function buildModernFilterHtml() {
+    var i;
+    var pos = '';
+    var labels = ['平一', '平二', '平三', '平四', '平五', '平六', '特码'];
+    for (i = 0; i < labels.length; i++) pos += historyChip('position', String(i), labels[i]);
+
+    var zodiacTop = '';
+    for (i = 0; i < 6; i++) zodiacTop += historyChip('zodiac', HISTORY_ZODIAC_OPTIONS[i], HISTORY_ZODIAC_OPTIONS[i]);
+    zodiacTop += historyChip('animal', 'poultry', '家禽');
+
+    var zodiacBottom = '';
+    for (i = 6; i < 12; i++) zodiacBottom += historyChip('zodiac', HISTORY_ZODIAC_OPTIONS[i], HISTORY_ZODIAC_OPTIONS[i]);
+    zodiacBottom += historyChip('animal', 'beast', '野兽');
+
+    var attrs = historyChip('wave', 'red', '红波')
+        + historyChip('wave', 'blue', '蓝波')
+        + historyChip('wave', 'green', '绿波')
+        + historyChip('oddEven', 'odd', '单数')
+        + historyChip('oddEven', 'even', '双数')
+        + historyChip('bigSmall', 'big', '大数')
+        + historyChip('bigSmall', 'small', '小数');
+
+    var tails = '';
+    for (i = 0; i < 10; i++) tails += historyChip('tail', String(i), i + '尾');
+    var heads = '';
+    for (i = 0; i < 5; i++) heads += historyChip('head', String(i), i + '头');
+
+    return ''
+        + historyLine('位置', 7, pos)
+        + '<dl class="filter-line sx clearfix"><h3>生肖</h3>' + historyGrid(7, zodiacTop) + historyGrid(7, zodiacBottom) + '</dl>'
+        + historyLine('属性', 7, attrs)
+        + historyLine('尾数', 7, tails)
+        + historyLine('头数', 7, heads);
+}
+
+function ensureJumpLinks() {
+    if (!HISTORY_SHOW_JUMP_LINKS) return;
+    var list = document.querySelector('.choice dl.sort ul');
+    if (!list || list.querySelector('.history-jump')) return;
+    list.insertAdjacentHTML('beforeend',
+        '<li class="history-jump-break"></li>'
+        + '<li class="history-jump-item"><a class="history-jump" target="_blank" rel="noopener noreferrer" href="' + HISTORY_LINK_ASSISTANT + '">挑码助手</a></li>'
+        + '<li class="history-jump-item"><a class="history-jump" target="_blank" rel="noopener noreferrer" href="' + HISTORY_LINK_HOME + '">返回官网</a></li>'
+    );
+}
+
+function relaxNarrowLayout() {
+    var links = document.querySelectorAll('.choice dl.sort a');
+    for (var i = 0; i < links.length; i++) {
+        links[i].style.width = '';
+    }
+}
+
+function ensureModernFilters() {
+    var choice = document.querySelector('.choice');
+    if (!choice || choice.querySelector('.filter-grid')) return;
+
+    var dls = choice.querySelectorAll('dl');
+    for (var i = 0; i < dls.length; i++) {
+        var dl = dls[i];
+        if (dl.classList.contains('sort') || dl.classList.contains('code-row')) continue;
+        if (dl.classList.contains('sx') || dl.querySelector('.choose_superior, .choose_tail, .choose_head, .reduction')) {
+            dl.parentNode.removeChild(dl);
+        }
+    }
+
+    var sort = choice.querySelector('dl.sort');
+    if (sort && !sort.querySelector('.reset-all-filters')) {
+        sort.insertAdjacentHTML('beforeend', '<button type="button" class="reset-all-filters" id="resetAllFilters">还原筛选</button>');
+    }
+
+    var years = choice.querySelector('ul.kjnf');
+    var html = buildModernFilterHtml();
+    if (years) years.insertAdjacentHTML('beforebegin', html);
+    else choice.insertAdjacentHTML('beforeend', html);
+
+    if (!document.getElementById('codeInput')) {
+        var codeHtml = codeFilterRow();
+        years = choice.querySelector('ul.kjnf');
+        if (years) years.insertAdjacentHTML('beforebegin', codeHtml);
+        else choice.insertAdjacentHTML('beforeend', codeHtml);
+    }
+}
+
 var theBall = function () {
-    function theBallOp(position, condition) {
-        var index = 0;
-        if (position.length > 0) index = 1;
-        if (condition.length > 0) index = 2;
-        if (condition.length > 0 && position.length > 0) index = 3;
+    ensureJumpLinks();
+    ensureModernFilters();
+    relaxNarrowLayout();
+    window.addEventListener('resize', relaxNarrowLayout);
 
-        var balls = document.querySelectorAll(".ball");
+    function ballNumber(ball) {
+        var span = ball.querySelector('span');
+        return span ? (span.textContent || '').trim() : '';
+    }
+
+    function listed(list, value) {
+        for (var i = 0; i < list.length; i++) {
+            if (list[i] === value) return true;
+        }
+        return false;
+    }
+
+    function readCodes() {
+        var input = document.getElementById('codeInput');
+        var codes = [];
+        if (!input) return codes;
+        String(input.value || '').split(/[,，\s]+/).forEach(function(part) {
+            var num = parseInt(part, 10);
+            if (!isNaN(num)) codes.push(num);
+        });
+        return codes;
+    }
+
+    function waveOf(num, span) {
+        if (span) {
+            if (span.classList.contains('red')) return 'red';
+            if (span.classList.contains('blue')) return 'blue';
+            if (span.classList.contains('green')) return 'green';
+        }
+        var value = parseInt(num, 10);
+        if (listed(HISTORY_WAVE_NUMBERS.red, value)) return 'red';
+        if (listed(HISTORY_WAVE_NUMBERS.blue, value)) return 'blue';
+        if (listed(HISTORY_WAVE_NUMBERS.green, value)) return 'green';
+        return '';
+    }
+
+    function emptyFilters(filters) {
+        return !filters.positions.length
+            && !filters.zodiacs.length
+            && !filters.waves.length
+            && !filters.oddEven.length
+            && !filters.bigSmall.length
+            && !filters.animals.length
+            && !filters.tails.length
+            && !filters.heads.length
+            && !filters.codes.length;
+    }
+
+    function theBallOp(filters) {
+        var balls = document.querySelectorAll('.ball');
+        var none = emptyFilters(filters);
         balls.forEach(function(ball) {
-            ball.classList.remove("opacityOne");
+            ball.classList.remove('opacityOne');
+            if (none) return;
 
-            if (index > 0) {
-                ball.classList.add("opacityOne");
+            var matched = true;
+            var numText = ballNumber(ball);
+            var value = parseInt(numText, 10);
+            var zodiac = ball.getAttribute('data-name') || '';
+            var span = ball.querySelector('span');
 
-                if (index === 1) {
-                    for (var i = 0; i < position.length; i++) {
-                        if (position[i] === ball.getAttribute("data-index")) {
-                            ball.classList.remove("opacityOne");
-                        }
-                    }
-                }
-
-                if (index === 2) {
-                    for (var i = 0; i < condition.length; i++) {
-                        if (condition[i] === ball.getAttribute("data-name")) {
-                            ball.classList.remove("opacityOne");
-                        }
-                    }
-                }
-
-                if (index === 3) {
-                    for (var i = 0; i < position.length; i++) {
-                        if (position[i] === ball.getAttribute("data-index")) {
-                            ball.classList.remove("opacityOne");
-                            ball.classList.add("opacityOne");
-
-                            for (var o = 0; o < condition.length; o++) {
-                                if (condition[o] === ball.getAttribute("data-name")) {
-                                    ball.classList.remove("opacityOne");
-                                }
-                            }
-                        }
-                    }
-                }
+            if (filters.positions.length && !listed(filters.positions, ball.getAttribute('data-index'))) matched = false;
+            if (matched && filters.zodiacs.length && !listed(filters.zodiacs, zodiac)) matched = false;
+            if (matched && filters.waves.length && !listed(filters.waves, waveOf(numText, span))) matched = false;
+            if (matched && filters.oddEven.length) {
+                var oddEven = (value % 2 === 1) ? 'odd' : 'even';
+                if (!listed(filters.oddEven, oddEven)) matched = false;
             }
+            if (matched && filters.bigSmall.length) {
+                var bigSmall = value >= 25 ? 'big' : 'small';
+                if (!listed(filters.bigSmall, bigSmall)) matched = false;
+            }
+            if (matched && filters.animals.length) {
+                var animal = HISTORY_POULTRY[zodiac] ? 'poultry' : 'beast';
+                if (!listed(filters.animals, animal)) matched = false;
+            }
+            if (matched && filters.tails.length) {
+                var tail = numText ? numText.charAt(numText.length - 1) : '';
+                if (!listed(filters.tails, tail)) matched = false;
+            }
+            if (matched && filters.heads.length) {
+                var head = '';
+                if (numText.length >= 2) head = numText.charAt(0);
+                else if (numText.length === 1) head = '0';
+                if (!listed(filters.heads, head)) matched = false;
+            }
+            if (matched && filters.codes.length && !listed(filters.codes, value)) matched = false;
+
+            if (!matched) ball.classList.add('opacityOne');
         });
     }
 
-    var positionList = [], conditionList = [];
+    function collectByKind(kind) {
+        var values = [];
+        document.querySelectorAll('.choose_filter.active[data-kind="' + kind + '"]').forEach(function(el) {
+            values.push(el.getAttribute('data-value'));
+        });
+        return values;
+    }
 
-    // 绑定选择器点击事件
+    function syncResetButton(filters) {
+        var btn = document.getElementById('resetAllFilters');
+        if (!btn) return;
+        if (emptyFilters(filters)) btn.classList.remove('active');
+        else btn.classList.add('active');
+    }
+
+    function updateSelectedOptions() {
+        var filters = {
+            positions: collectByKind('position'),
+            zodiacs: collectByKind('zodiac'),
+            waves: collectByKind('wave'),
+            oddEven: collectByKind('oddEven'),
+            bigSmall: collectByKind('bigSmall'),
+            animals: collectByKind('animal'),
+            tails: collectByKind('tail'),
+            heads: collectByKind('head'),
+            codes: readCodes()
+        };
+        syncResetButton(filters);
+        theBallOp(filters);
+    }
+
     document.addEventListener('click', function(e) {
-        if (e.target && e.target.classList.contains('choose_superior')) {
-            // 切换active状态
+        if (e.target && e.target.classList && e.target.classList.contains('choose_filter')) {
             e.target.classList.toggle('active');
-
-            // 更新选中的选项
             updateSelectedOptions();
         }
     });
 
-    // 更新选中的选项
-    function updateSelectedOptions() {
-        var list = [], lists = [];
-
-        // 收集所有激活的选项
-        var activeOptions = document.querySelectorAll(".choose_superior.active");
-        activeOptions.forEach(function(el) {
-            var value = el.getAttribute("data-value");
-            // 判断是数字还是生肖
-            if (!isNaN(value) && value !== '') {
-                list.push(value);
-            } else {
-                lists.push(value);
-            }
-        });
-
-        positionList = list;
-        conditionList = lists;
-        theBallOp(positionList, conditionList);
-    }
-
-    // 绑定还原按钮点击事件
-    var reductions = document.querySelectorAll(".reduction");
-    reductions.forEach(function(element) {
-        element.addEventListener('click', function(e) {
+    var resetBtn = document.getElementById('resetAllFilters');
+    if (resetBtn) {
+        resetBtn.addEventListener('click', function(e) {
             e.stopPropagation();
-            var index = parseInt(this.value);
-
-            // 找到按钮所在的组
-            var group = this.closest('.choice-input');
-
-            if (group) {
-                // 清空对应组的active状态
-                group.querySelectorAll(".choose_superior").forEach(function(el) {
-                    el.classList.remove("active");
-                });
-
-                // 更新对应的列表
-                if (index === 0) {
-                    positionList = [];
-                } else {
-                    conditionList = [];
-                }
-
-                theBallOp(positionList, conditionList);
-            }
-        });
-    });
-
-    // 绑定年份更多点击事件
-    var yearMore = document.querySelector(".yearMore");
-    if (yearMore) {
-        yearMore.addEventListener('click', function() {
-            var yearDialog = document.querySelector(".yearDialog");
-            if (yearDialog) {
-                yearDialog.style.display = yearDialog.style.display === 'none' ? '' : 'none';
-            }
+            document.querySelectorAll('.choose_filter.active').forEach(function(el) {
+                el.classList.remove('active');
+            });
+            var input = document.getElementById('codeInput');
+            if (input) input.value = '';
+            updateSelectedOptions();
         });
     }
+
+    var codeInput = document.getElementById('codeInput');
+    if (codeInput) {
+        codeInput.addEventListener('input', function() {
+            updateSelectedOptions();
+        });
+    }
+
+    updateSelectedOptions();
 }
 
 // 动态加载脚本
@@ -210,7 +362,8 @@ function reportHeight() {
     // 点击事件处理
     document.addEventListener('click', function(e) {
         // 如果点击了更多按钮
-        if (e.target.classList.contains('yearMore')) {
+        var moreBtn = e.target.closest ? e.target.closest('.yearMore') : null;
+        if (moreBtn) {
             var dialog = document.querySelector('.yearDialog');
             if (dialog) {
                 e.preventDefault();
@@ -236,8 +389,9 @@ function reportHeight() {
             var moreBtn = document.querySelector('.yearMore');
             
             // 检查点击是否在对话框或更多按钮之外
-            if (dialog && 
-                !dialog.contains(e.target) && 
+            if (dialog &&
+                !dialog.contains(e.target) &&
+                moreBtn && !moreBtn.contains(e.target) &&
                 e.target !== moreBtn) {
                 dialog.style.display = 'none';
                 dialogVisible = false;

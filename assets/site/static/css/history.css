@@ -99,24 +99,47 @@ div.box div.wzzy ul li p{border-radius:4px;background:#EEE;padding:4px 5px;color
 div.box div.jxct ul{margin-top:3px;}
 div.box div.jxct ul li{float:left;border:1px solid #FF8000;margin:1px;padding:5px 0;width:calc(16.66% - 2px);border-radius:4px;font-size:1rem;color:#0000FF}
 div.box div.jxct ul li font{color:#333}
-div.box div.choice{}
-div.box div.choice.pad4{padding-bottom:0}
+div.box div.choice{display:flex;flex-direction:column;gap:2px;background:#ffffcc;padding:2px;padding-bottom:0}
+div.box div.choice.pad4{padding:2px;padding-bottom:0}
 div.box div.choice ul.kjnf{padding:5px 0;text-align:center;background:#E7E7E7;color:#fff}
 div.box div.choice ul.kjnf li{float:left;display:block;margin:2px;padding:4px 0;width:calc(16.66% - 4px);border:1px solid #fff;background:#fe9f01;border-radius:6px}
 div.box div.choice ul.kjnf li a{color:#fff;}
 div.box div.choice ul.kjnf li.active{background:#fff;font-weight:bold}
 div.box div.choice ul.kjnf li.active a{color:#333}
-div.box div.choice div.yearDialog{position:fixed;max-width:720px;height:100%;background:rgba(0,0,0,.5);z-index:1001;display:none;width: 100%;  left: 4px;right: 4px; margin: 0 auto;  box-sizing: border-box;padding: 0px 3px}
-div.box div.choice div.yearDialog ul.kjnf{background:#fff;padding: 5px 0;}
-div.box div.choice div.yearDialog ul.kjnf li{border-color:#eee;border-radius:6px}
-div.box div.choice dl{line-height:26px;text-align:center;padding-bottom:8px;background:#ffffcc}
-div.box div.choice dl.sx{font-size:1.2rem;border-bottom:1px solid #ccc}
-div.box div.choice dl h3 {float:left;width:10%;line-height:30px;color:#ff0000;font-size:1.2rem;}
-div.box div.choice dl ul {float:left;width:90%}
-div.box div.choice dl ul li{float:left;width:7.69%;padding:2px 0;}
-div.box div.choice dl ul li .position_superior{width:35px;margin:0 auto;text-align:center;border-radius:3px;clear:none;cursor:pointer;border:1px solid #ccc}
-div.box div.choice dl ul li .active{background:#ec6337;color:#fff;border-color:#ec6337;}
-div.box div.choice dl ul li button.position_superior{height:26px;background:#0000ff;border-color:#0000ff;color:#fff}
+div.box div.choice div.yearDialog{position:static;height:auto;background:transparent;z-index:auto;display:none;width:100%;margin:0;padding:0}
+div.box div.choice div.yearDialog ul.kjnf{background:#e7e7e7;padding:2px 0 5px}
+div.box div.choice div.yearDialog ul.kjnf li{border-color:#fff;border-radius:6px}
+div.box div.choice ul.kjnf li span.yearMore{display:block;margin:-4px 0;padding:4px 0;cursor:pointer;color:#fff}
+div.box div.choice dl{display:flex;align-items:flex-start;gap:0;line-height:normal;text-align:center;padding:0 2px 1px;background:#ffffcc}
+div.box div.choice dl.sx{flex-wrap:wrap;row-gap:2px;border-bottom:0;font-size:13px}
+div.box div.choice dl.filter-line{flex-wrap:nowrap;align-items:flex-start;padding:0 2px}
+div.box div.choice dl.filter-line.sx{display:grid;grid-template-columns:42px minmax(0,1fr);align-items:start;column-gap:0;row-gap:2px}
+div.box div.choice dl h3{float:none;flex:0 0 42px;width:42px;margin-top:0;line-height:30px;color:#ff0000;font-size:14px;text-align:center}
+div.box div.choice dl.sort{position:relative;padding-top:2px;padding-bottom:2px}
+div.box div.choice dl.sort h3{flex:0 0 42px;width:42px;margin-top:0;line-height:30px}
+div.box div.choice dl.sort ul{float:none;display:flex;flex:1;flex-wrap:wrap;justify-content:flex-start;align-items:center;column-gap:2px;row-gap:2px;width:auto;min-width:0;padding:2px 82px 2px 0}
+div.box div.choice dl ul:before,div.box div.choice dl ul:after{content:none;display:none}
+div.box div.choice dl ul li{float:none;width:auto;margin:0;padding:0;flex:0 0 auto}
+div.box div.choice dl.sort ul li:empty{display:none}
+div.box div.choice dl.sort ul li a{display:flex;align-items:center;justify-content:center;width:auto;min-width:60px;min-height:30px;margin:0;padding:0 2px;box-sizing:border-box;text-align:center;border-radius:4px;white-space:nowrap;border:1px solid #ccc;background:#fff;font-size:13px;line-height:18px}
+div.box div.choice dl.sort ul li a.active{border-color:#00f;background:#00f;color:#fff}
+div.box div.choice dl.sort ul li.history-jump-item{margin-left:0}
+div.box div.choice dl.sort ul li a.history-jump{background:#0000ff;color:#fff;border-color:#0000ff}
+div.box div.choice dl.sort .reset-all-filters{position:absolute;top:50%;right:4px;transform:translateY(-50%);min-height:30px;padding:0 8px;border-radius:4px;background:#ccc;color:#999;font-size:13px;white-space:nowrap}
+div.box div.choice dl.sort .reset-all-filters.active{background:#fe9f01;color:#fff}
+div.box div.choice dl.filter-line > h3{flex:0 0 42px;width:42px;line-height:30px}
+div.box div.choice dl.filter-line.sx > h3{grid-column:1;grid-row:1 / span 2}
+div.box div.choice dl.filter-line.sx > ul{grid-column:2;width:100%}
+div.box div.choice dl.filter-line ul.filter-grid{display:grid;float:none;flex:1 1 auto;width:auto;min-width:0;padding:0;column-gap:2px;row-gap:2px;grid-template-columns:repeat(8,minmax(0,1fr))}
+div.box div.choice dl.filter-line ul.filter-grid--7{grid-template-columns:repeat(7,minmax(0,1fr))}
+div.box div.choice dl.filter-line ul.filter-grid--8{grid-template-columns:repeat(8,minmax(0,1fr))}
+div.box div.choice dl.filter-line ul.filter-grid li{float:none;width:auto;min-width:0;padding:0}
+div.box div.choice dl.filter-line ul.filter-grid li .position_superior{display:flex;align-items:center;justify-content:center;width:100%;min-height:30px;margin:0;padding:0 2px;box-sizing:border-box;text-align:center;border:1px solid #ccc;border-radius:4px;background:#fff;color:#333;font-size:13px;line-height:18px;white-space:nowrap;cursor:pointer}
+div.box div.choice dl.filter-line ul.filter-grid li .position_superior.active{border-color:#ec6337;background:#ec6337;color:#fff}
+div.box div.choice dl.code-row{align-items:center;padding:2px}
+div.box div.choice dl.code-row ul{float:none;flex:1;width:auto;min-width:0;display:flex;flex-wrap:nowrap;justify-content:flex-start;align-items:center;gap:6px}
+div.box div.choice dl.code-row ul li.code-input{width:188px;padding:0}
+div.box div.choice dl.code-row ul li.code-input input{display:block;width:180px;height:30px;box-sizing:border-box;-webkit-appearance:none;appearance:none;border:1px solid #ccc;border-radius:4px;padding:0 8px;background:#fff;color:#333;font-size:13px;line-height:28px}
 div.box div.history.pad4{padding-top:0}
 div.box div.history ul li dl div.opacityOne{opacity:0.1;}
 div.box div.history div.checked{padding:5px;background:#ffffcc;color:#999;font-size:14px}
@@ -174,10 +197,7 @@ div.footer p{padding:4px 0;}
     div.top .logobox .logo{margin-left:5px}
     div.top .nav span{font-size:1.1rem}
 	div.box{margin:4px}
-	div.box div.choice div.yearDialog{left:4px;right:4px;padding: 0px 3px;width:97.5%}
-	div.box div.choice dl.sx h3{line-height:60px;}
-	div.box div.choice dl ul li{float:left;width:12.5%;padding:2px 0;}
-	div.box div.choice dl.sx ul li button.position_superior{width:78px;}
+	div.box div.choice div.yearDialog{width:100%}
 	div.box div.ptwx ul li{font-size:1.3rem}
 	div.box div.ptwx ul li span font{font-size:1.1rem}
 	div.box div.yxym table td.c{font-size:1.2rem}
@@ -185,4 +205,6 @@ div.footer p{padding:4px 0;}
 	div.box div.jxct ul li{width:calc(25% - 2px)}
 	div.box .article ul.content li dt.f8{margin:0 auto;width:180px}
 	div.box .article ul.content li dt.f14{margin:0 auto;width:310px}
+	div.box div.choice dl.sort ul li.history-jump-break{display:block;flex:0 0 100%;width:0;height:0;overflow:hidden;padding:0;margin:0;border:0}
+	div.box div.choice dl.sort ul li.history-jump-item{margin-top:-6px}
 }
