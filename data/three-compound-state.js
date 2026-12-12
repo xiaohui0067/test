@@ -1,12 +1,12 @@
 window.__THREE_COMPOUND_STATE__ = {
-  "generatedAt": "2026-12-11 07:06:19",
+  "generatedAt": "2026-12-12 06:46:33",
   "items": [
     {
       "source": "am",
       "year": "2026",
-      "latestIssue": 344,
-      "computedAt": "2026-12-11 07:06:19",
-      "status": "cached",
+      "latestIssue": 345,
+      "computedAt": "2026-12-12 06:46:33",
+      "status": "changed",
       "pools": [
         {
           "poolSize": 5,
@@ -1136,7 +1136,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 331,
               "end": 335,
-              "count": 5,
+              "count": 6,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -1164,7 +1164,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 341,
               "end": 345,
-              "count": 4,
+              "count": 5,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -1177,18 +1177,18 @@ window.__THREE_COMPOUND_STATE__ = {
             }
           ],
           "covered": 18,
-          "total": 68,
+          "total": 69,
           "hitDraws": 19,
-          "hitRate": 26.47,
+          "hitRate": 26.09,
           "recentCovered": 0,
           "recentTotal": 10,
           "recentHitRate": 0.0,
-          "currentMiss": 19,
-          "maxMiss": 19,
+          "currentMiss": 20,
+          "maxMiss": 20,
           "healthStatus": "downrank-observe",
           "healthReason": "recent-coverage-below-year",
           "computedBy": "python-local-search",
-          "status": "cached",
+          "status": "no-change",
           "changeTime": "2026-09-16 17:46:30",
           "changeHistory": [
             {
@@ -3507,7 +3507,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 331,
               "end": 335,
-              "count": 5,
+              "count": 6,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -3537,7 +3537,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 341,
               "end": 345,
-              "count": 4,
+              "count": 5,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -3551,18 +3551,18 @@ window.__THREE_COMPOUND_STATE__ = {
             }
           ],
           "covered": 26,
-          "total": 68,
+          "total": 69,
           "hitDraws": 29,
-          "hitRate": 38.24,
-          "recentCovered": 2,
+          "hitRate": 37.68,
+          "recentCovered": 1,
           "recentTotal": 10,
-          "recentHitRate": 20.0,
-          "currentMiss": 8,
-          "maxMiss": 8,
+          "recentHitRate": 10.0,
+          "currentMiss": 9,
+          "maxMiss": 9,
           "healthStatus": "downrank-observe",
-          "healthReason": "two-completed-window-misses",
+          "healthReason": "recent-coverage-below-year",
           "computedBy": "python-local-search",
-          "status": "cached",
+          "status": "no-change",
           "changeTime": "2026-11-28 21:21:31",
           "changeHistory": [
             {
@@ -6225,7 +6225,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 331,
               "end": 335,
-              "count": 5,
+              "count": 6,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -6257,7 +6257,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 341,
               "end": 345,
-              "count": 4,
+              "count": 5,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -6272,20 +6272,60 @@ window.__THREE_COMPOUND_STATE__ = {
             }
           ],
           "covered": 36,
-          "total": 68,
+          "total": 69,
           "hitDraws": 42,
-          "hitRate": 52.94,
-          "recentCovered": 4,
+          "hitRate": 52.17,
+          "recentCovered": 3,
           "recentTotal": 10,
-          "recentHitRate": 40.0,
-          "currentMiss": 3,
+          "recentHitRate": 30.0,
+          "currentMiss": 4,
           "maxMiss": 4,
           "healthStatus": "downrank-observe",
-          "healthReason": "two-completed-window-misses",
+          "healthReason": "recent-coverage-below-year",
           "computedBy": "python-local-search",
-          "status": "cached",
-          "changeTime": "2026-12-11 06:50:44",
+          "status": "changed",
+          "changeTime": "2026-12-12 06:46:33",
           "changeHistory": [
+            {
+              "changedAt": "2026-12-12 06:46:33",
+              "issue": 345,
+              "beforePool": [
+                "02",
+                "17",
+                "18",
+                "32",
+                "38",
+                "42",
+                "46"
+              ],
+              "afterPool": [
+                "02",
+                "17",
+                "18",
+                "32",
+                "38",
+                "42",
+                "46"
+              ],
+              "beforeCovered": 36,
+              "afterCovered": 37,
+              "beforeHitRate": 52.94,
+              "afterHitRate": 53.62,
+              "kept": [
+                "02",
+                "17",
+                "18",
+                "32",
+                "38",
+                "42",
+                "46"
+              ],
+              "added": [],
+              "removed": [],
+              "changeCount": 0,
+              "changeLevel": "stable",
+              "reason": "better-completed-window-coverage-pool"
+            },
             {
               "changedAt": "2026-12-11 06:50:44",
               "issue": 344,
@@ -7570,46 +7610,6 @@ window.__THREE_COMPOUND_STATE__ = {
               "changeCount": 0,
               "changeLevel": "stable",
               "reason": "better-completed-window-coverage-pool"
-            },
-            {
-              "changedAt": "2026-10-21 18:18:11",
-              "issue": 294,
-              "beforePool": [
-                "12",
-                "17",
-                "22",
-                "24",
-                "28",
-                "34",
-                "42"
-              ],
-              "afterPool": [
-                "12",
-                "17",
-                "22",
-                "24",
-                "28",
-                "34",
-                "42"
-              ],
-              "beforeCovered": 30,
-              "afterCovered": 32,
-              "beforeHitRate": 51.72,
-              "afterHitRate": 55.17,
-              "kept": [
-                "12",
-                "17",
-                "22",
-                "24",
-                "28",
-                "34",
-                "42"
-              ],
-              "added": [],
-              "removed": [],
-              "changeCount": 0,
-              "changeLevel": "stable",
-              "reason": "better-completed-window-coverage-pool"
             }
           ]
         },
@@ -7619,8 +7619,8 @@ window.__THREE_COMPOUND_STATE__ = {
             "02",
             "17",
             "18",
-            "22",
-            "34",
+            "31",
+            "32",
             "38",
             "42",
             "46"
@@ -9288,7 +9288,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 331,
               "end": 335,
-              "count": 5,
+              "count": 6,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -9322,7 +9322,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 341,
               "end": 345,
-              "count": 4,
+              "count": 5,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -9338,20 +9338,67 @@ window.__THREE_COMPOUND_STATE__ = {
             }
           ],
           "covered": 44,
-          "total": 68,
+          "total": 69,
           "hitDraws": 54,
-          "hitRate": 64.71,
-          "recentCovered": 3,
+          "hitRate": 63.77,
+          "recentCovered": 2,
           "recentTotal": 10,
-          "recentHitRate": 30.0,
-          "currentMiss": 4,
-          "maxMiss": 4,
+          "recentHitRate": 20.0,
+          "currentMiss": 5,
+          "maxMiss": 5,
           "healthStatus": "downrank-observe",
           "healthReason": "recent-coverage-below-year",
           "computedBy": "python-local-search",
-          "status": "cached",
-          "changeTime": "2026-12-11 06:50:44",
+          "status": "changed",
+          "changeTime": "2026-12-12 06:46:33",
           "changeHistory": [
+            {
+              "changedAt": "2026-12-12 06:46:33",
+              "issue": 345,
+              "beforePool": [
+                "02",
+                "17",
+                "18",
+                "22",
+                "34",
+                "38",
+                "42",
+                "46"
+              ],
+              "afterPool": [
+                "02",
+                "17",
+                "18",
+                "31",
+                "32",
+                "38",
+                "42",
+                "46"
+              ],
+              "beforeCovered": 44,
+              "afterCovered": 45,
+              "beforeHitRate": 64.71,
+              "afterHitRate": 65.22,
+              "kept": [
+                "02",
+                "17",
+                "18",
+                "38",
+                "42",
+                "46"
+              ],
+              "added": [
+                "31",
+                "32"
+              ],
+              "removed": [
+                "22",
+                "34"
+              ],
+              "changeCount": 4,
+              "changeLevel": "medium-change",
+              "reason": "better-completed-window-coverage-pool"
+            },
             {
               "changedAt": "2026-12-11 06:50:44",
               "issue": 344,
@@ -10722,49 +10769,6 @@ window.__THREE_COMPOUND_STATE__ = {
               "changeCount": 0,
               "changeLevel": "stable",
               "reason": "better-completed-window-coverage-pool"
-            },
-            {
-              "changedAt": "2026-11-05 20:50:13",
-              "issue": 309,
-              "beforePool": [
-                "12",
-                "17",
-                "22",
-                "24",
-                "28",
-                "31",
-                "34",
-                "42"
-              ],
-              "afterPool": [
-                "12",
-                "17",
-                "22",
-                "24",
-                "28",
-                "31",
-                "34",
-                "42"
-              ],
-              "beforeCovered": 42,
-              "afterCovered": 43,
-              "beforeHitRate": 68.85,
-              "afterHitRate": 70.49,
-              "kept": [
-                "12",
-                "17",
-                "22",
-                "24",
-                "28",
-                "31",
-                "34",
-                "42"
-              ],
-              "added": [],
-              "removed": [],
-              "changeCount": 0,
-              "changeLevel": "stable",
-              "reason": "better-completed-window-coverage-pool"
             }
           ]
         }
@@ -11769,7 +11773,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 331,
               "end": 335,
-              "count": 5,
+              "count": 6,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -11797,7 +11801,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 341,
               "end": 345,
-              "count": 4,
+              "count": 5,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -11810,13 +11814,13 @@ window.__THREE_COMPOUND_STATE__ = {
             }
           ],
           "covered": 6,
-          "total": 68,
+          "total": 69,
           "hitDraws": 6,
-          "hitRate": 8.82,
+          "hitRate": 8.7,
           "recentCovered": 0,
           "recentTotal": 10,
           "recentHitRate": 0.0,
-          "currentMiss": 14,
+          "currentMiss": 15,
           "maxMiss": 22,
           "healthStatus": "downrank-observe",
           "healthReason": "two-completed-window-misses",
@@ -12809,7 +12813,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 331,
               "end": 335,
-              "count": 5,
+              "count": 6,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -12837,7 +12841,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 341,
               "end": 345,
-              "count": 4,
+              "count": 5,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -12850,12 +12854,12 @@ window.__THREE_COMPOUND_STATE__ = {
             }
           ],
           "yearCovered": 6,
-          "yearTotal": 68,
-          "yearHitRate": 8.82,
+          "yearTotal": 69,
+          "yearHitRate": 8.7,
           "yearRecentCovered": 0,
           "yearRecentTotal": 10,
           "yearRecentHitRate": 0.0,
-          "yearCurrentMiss": 14,
+          "yearCurrentMiss": 15,
           "yearMaxMiss": 22,
           "historyWindows": [
             {
@@ -14336,7 +14340,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 331,
               "end": 335,
-              "count": 45,
+              "count": 46,
               "hits": [
                 {
                   "issue": 331,
@@ -14374,7 +14378,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 341,
               "end": 345,
-              "count": 44,
+              "count": 45,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -14492,7 +14496,7 @@ window.__THREE_COMPOUND_STATE__ = {
             "42"
           ],
           "computedBy": "python-local-search",
-          "status": "cached",
+          "status": "no-change",
           "changeTime": "2026-09-25 18:06:39",
           "changeHistory": [
             {
@@ -16764,7 +16768,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 331,
               "end": 335,
-              "count": 5,
+              "count": 6,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -16794,7 +16798,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 341,
               "end": 345,
-              "count": 4,
+              "count": 5,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -16808,13 +16812,13 @@ window.__THREE_COMPOUND_STATE__ = {
             }
           ],
           "covered": 12,
-          "total": 68,
+          "total": 69,
           "hitDraws": 16,
-          "hitRate": 17.65,
+          "hitRate": 17.39,
           "recentCovered": 1,
           "recentTotal": 10,
           "recentHitRate": 10.0,
-          "currentMiss": 5,
+          "currentMiss": 6,
           "maxMiss": 9,
           "healthStatus": "downrank-observe",
           "healthReason": "two-completed-window-misses",
@@ -17969,7 +17973,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 331,
               "end": 335,
-              "count": 5,
+              "count": 6,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -17999,7 +18003,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 341,
               "end": 345,
-              "count": 4,
+              "count": 5,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -18013,12 +18017,12 @@ window.__THREE_COMPOUND_STATE__ = {
             }
           ],
           "yearCovered": 12,
-          "yearTotal": 68,
-          "yearHitRate": 17.65,
+          "yearTotal": 69,
+          "yearHitRate": 17.39,
           "yearRecentCovered": 1,
           "yearRecentTotal": 10,
           "yearRecentHitRate": 10.0,
-          "yearCurrentMiss": 5,
+          "yearCurrentMiss": 6,
           "yearMaxMiss": 9,
           "historyWindows": [
             {
@@ -19879,7 +19883,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 331,
               "end": 335,
-              "count": 45,
+              "count": 46,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -19937,7 +19941,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 341,
               "end": 345,
-              "count": 44,
+              "count": 45,
               "hits": [
                 {
                   "issue": 341,
@@ -20112,7 +20116,7 @@ window.__THREE_COMPOUND_STATE__ = {
             "42"
           ],
           "computedBy": "python-local-search",
-          "status": "cached",
+          "status": "no-change",
           "changeTime": "2026-08-18 14:17:44",
           "changeHistory": [
             {
@@ -21558,7 +21562,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 331,
               "end": 335,
-              "count": 5,
+              "count": 6,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -21590,7 +21594,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 341,
               "end": 345,
-              "count": 4,
+              "count": 5,
               "hits": [
                 {
                   "issue": 341,
@@ -21614,17 +21618,17 @@ window.__THREE_COMPOUND_STATE__ = {
               ]
             }
           ],
-          "covered": 15,
-          "total": 68,
-          "hitDraws": 17,
-          "hitRate": 22.06,
+          "covered": 16,
+          "total": 69,
+          "hitDraws": 18,
+          "hitRate": 23.19,
           "recentCovered": 4,
           "recentTotal": 10,
           "recentHitRate": 40.0,
-          "currentMiss": 2,
+          "currentMiss": 0,
           "maxMiss": 9,
-          "healthStatus": "downrank-observe",
-          "healthReason": "two-completed-window-misses",
+          "healthStatus": "normal-observe",
+          "healthReason": "compound-window-stable",
           "yearWindows": [
             {
               "start": 1,
@@ -22858,7 +22862,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 331,
               "end": 335,
-              "count": 5,
+              "count": 6,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -22890,7 +22894,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 341,
               "end": 345,
-              "count": 4,
+              "count": 5,
               "hits": [
                 {
                   "issue": 341,
@@ -22914,13 +22918,13 @@ window.__THREE_COMPOUND_STATE__ = {
               ]
             }
           ],
-          "yearCovered": 15,
-          "yearTotal": 68,
-          "yearHitRate": 22.06,
+          "yearCovered": 16,
+          "yearTotal": 69,
+          "yearHitRate": 23.19,
           "yearRecentCovered": 4,
           "yearRecentTotal": 10,
           "yearRecentHitRate": 40.0,
-          "yearCurrentMiss": 2,
+          "yearCurrentMiss": 0,
           "yearMaxMiss": 9,
           "historyWindows": [
             {
@@ -25156,7 +25160,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 331,
               "end": 335,
-              "count": 45,
+              "count": 46,
               "hits": [
                 {
                   "issue": 334,
@@ -25208,7 +25212,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 341,
               "end": 345,
-              "count": 44,
+              "count": 45,
               "hits": [
                 {
                   "issue": 341,
@@ -25446,7 +25450,7 @@ window.__THREE_COMPOUND_STATE__ = {
             "46"
           ],
           "computedBy": "python-local-search",
-          "status": "cached",
+          "status": "no-change",
           "changeTime": "2026-09-16 17:46:30",
           "changeHistory": [
             {
@@ -28427,7 +28431,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 331,
               "end": 335,
-              "count": 5,
+              "count": 6,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -28471,7 +28475,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 341,
               "end": 345,
-              "count": 4,
+              "count": 5,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -28487,13 +28491,13 @@ window.__THREE_COMPOUND_STATE__ = {
             }
           ],
           "covered": 38,
-          "total": 68,
+          "total": 69,
           "hitDraws": 46,
-          "hitRate": 55.88,
-          "recentCovered": 6,
+          "hitRate": 55.07,
+          "recentCovered": 5,
           "recentTotal": 10,
-          "recentHitRate": 60.0,
-          "currentMiss": 0,
+          "recentHitRate": 50.0,
+          "currentMiss": 1,
           "maxMiss": 4,
           "healthStatus": "normal-observe",
           "healthReason": "compound-window-stable",
@@ -30070,7 +30074,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 331,
               "end": 335,
-              "count": 5,
+              "count": 6,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -30114,7 +30118,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 341,
               "end": 345,
-              "count": 4,
+              "count": 5,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -30130,12 +30134,12 @@ window.__THREE_COMPOUND_STATE__ = {
             }
           ],
           "yearCovered": 38,
-          "yearTotal": 68,
-          "yearHitRate": 55.88,
-          "yearRecentCovered": 6,
+          "yearTotal": 69,
+          "yearHitRate": 55.07,
+          "yearRecentCovered": 5,
           "yearRecentTotal": 10,
-          "yearRecentHitRate": 60.0,
-          "yearCurrentMiss": 0,
+          "yearRecentHitRate": 50.0,
+          "yearCurrentMiss": 1,
           "yearMaxMiss": 4,
           "historyWindows": [
             {
@@ -33165,7 +33169,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 331,
               "end": 335,
-              "count": 45,
+              "count": 46,
               "hits": [
                 {
                   "issue": 333,
@@ -33274,7 +33278,7 @@ window.__THREE_COMPOUND_STATE__ = {
             {
               "start": 341,
               "end": 345,
-              "count": 44,
+              "count": 45,
               "hits": [
                 {
                   "issue": 341,
@@ -33513,14 +33517,14 @@ window.__THREE_COMPOUND_STATE__ = {
             "02",
             "17",
             "18",
-            "22",
-            "34",
+            "31",
+            "32",
             "38",
             "42",
             "46"
           ],
           "computedBy": "python-local-search",
-          "status": "cached",
+          "status": "no-change",
           "changeTime": "2026-09-19 16:55:22",
           "changeHistory": [
             {
@@ -35008,7 +35012,7 @@ window.__THREE_COMPOUND_STATE__ = {
       "source": "hk",
       "year": "2026",
       "latestIssue": 130,
-      "computedAt": "2026-12-11 07:06:19",
+      "computedAt": "2026-12-12 06:46:33",
       "status": "cached",
       "pools": [
         {
