@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-26 18:47:25",
+  "generatedAt": "2026-12-27 18:36:38",
   "items": [
     {
       "source": "am",
       "year": "2026",
-      "latestIssue": 360,
-      "computedAt": "2026-12-26 18:47:25",
-      "status": "cached",
+      "latestIssue": 361,
+      "computedAt": "2026-12-27 18:36:38",
+      "status": "changed",
       "pools": [
         {
           "poolSize": 5,
@@ -1178,7 +1178,7 @@
             {
               "start": 346,
               "end": 350,
-              "count": 6,
+              "count": 7,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -1216,6 +1216,20 @@
                 "26",
                 "44"
               ]
+            },
+            {
+              "start": 361,
+              "end": 365,
+              "count": 1,
+              "hits": [],
+              "covered": false,
+              "poolSnapshot": [
+                "04",
+                "12",
+                "17",
+                "26",
+                "44"
+              ]
             }
           ],
           "covered": 18,
@@ -1230,9 +1244,43 @@
           "healthStatus": "downrank-observe",
           "healthReason": "recent-coverage-below-year",
           "computedBy": "python-local-search",
-          "status": "cached",
-          "changeTime": "2026-12-26 18:24:31",
+          "status": "changed",
+          "changeTime": "2026-12-27 18:36:38",
           "changeHistory": [
+            {
+              "changedAt": "2026-12-27 18:36:38",
+              "issue": 361,
+              "beforePool": [
+                "04",
+                "12",
+                "17",
+                "26",
+                "44"
+              ],
+              "afterPool": [
+                "04",
+                "12",
+                "17",
+                "26",
+                "44"
+              ],
+              "beforeCovered": 18,
+              "afterCovered": 19,
+              "beforeHitRate": 25.0,
+              "afterHitRate": 26.39,
+              "kept": [
+                "04",
+                "12",
+                "17",
+                "26",
+                "44"
+              ],
+              "added": [],
+              "removed": [],
+              "changeCount": 0,
+              "changeLevel": "stable",
+              "reason": "better-completed-window-coverage-pool"
+            },
             {
               "changedAt": "2026-12-26 18:24:31",
               "issue": 360,
@@ -2193,40 +2241,6 @@
             {
               "changedAt": "2026-08-25 14:27:12",
               "issue": 237,
-              "beforePool": [
-                "11",
-                "12",
-                "16",
-                "17",
-                "42"
-              ],
-              "afterPool": [
-                "11",
-                "12",
-                "16",
-                "17",
-                "42"
-              ],
-              "beforeCovered": 10,
-              "afterCovered": 17,
-              "beforeHitRate": 21.28,
-              "afterHitRate": 36.17,
-              "kept": [
-                "11",
-                "12",
-                "16",
-                "17",
-                "42"
-              ],
-              "added": [],
-              "removed": [],
-              "changeCount": 0,
-              "changeLevel": "stable",
-              "reason": "better-completed-window-coverage-pool"
-            },
-            {
-              "changedAt": "2026-08-24 14:24:57",
-              "issue": 236,
               "beforePool": [
                 "11",
                 "12",
@@ -3599,7 +3613,7 @@
             {
               "start": 346,
               "end": 350,
-              "count": 6,
+              "count": 7,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -3650,6 +3664,31 @@
                 "17",
                 "42"
               ]
+            },
+            {
+              "start": 361,
+              "end": 365,
+              "count": 1,
+              "hits": [
+                {
+                  "issue": 361,
+                  "date": "2026-12-27",
+                  "matched": [
+                    "05",
+                    "12",
+                    "17"
+                  ]
+                }
+              ],
+              "covered": true,
+              "poolSnapshot": [
+                "05",
+                "11",
+                "12",
+                "16",
+                "17",
+                "42"
+              ]
             }
           ],
           "covered": 27,
@@ -3664,7 +3703,7 @@
           "healthStatus": "downrank-observe",
           "healthReason": "recent-coverage-below-year",
           "computedBy": "python-local-search",
-          "status": "cached",
+          "status": "no-change",
           "changeTime": "2026-12-21 21:52:41",
           "changeHistory": [
             {
@@ -6385,7 +6424,7 @@
             {
               "start": 346,
               "end": 350,
-              "count": 6,
+              "count": 7,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -6429,6 +6468,32 @@
                 "39",
                 "47"
               ]
+            },
+            {
+              "start": 361,
+              "end": 365,
+              "count": 1,
+              "hits": [
+                {
+                  "issue": 361,
+                  "date": "2026-12-27",
+                  "matched": [
+                    "05",
+                    "12",
+                    "17"
+                  ]
+                }
+              ],
+              "covered": true,
+              "poolSnapshot": [
+                "05",
+                "11",
+                "12",
+                "16",
+                "17",
+                "35",
+                "42"
+              ]
             }
           ],
           "covered": 37,
@@ -6443,7 +6508,7 @@
           "healthStatus": "downrank-observe",
           "healthReason": "recent-coverage-below-year",
           "computedBy": "python-local-search",
-          "status": "cached",
+          "status": "no-change",
           "changeTime": "2026-12-25 19:30:39",
           "changeHistory": [
             {
@@ -7775,14 +7840,14 @@
         {
           "poolSize": 8,
           "pool": [
-            "04",
-            "12",
+            "02",
             "17",
-            "25",
-            "32",
-            "34",
-            "43",
-            "46"
+            "22",
+            "23",
+            "24",
+            "28",
+            "31",
+            "47"
           ],
           "windows": [
             {
@@ -9497,7 +9562,7 @@
             {
               "start": 346,
               "end": 350,
-              "count": 6,
+              "count": 7,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -9544,6 +9609,23 @@
                 "43",
                 "46"
               ]
+            },
+            {
+              "start": 361,
+              "end": 365,
+              "count": 1,
+              "hits": [],
+              "covered": false,
+              "poolSnapshot": [
+                "04",
+                "12",
+                "17",
+                "25",
+                "32",
+                "34",
+                "43",
+                "46"
+              ]
             }
           ],
           "covered": 44,
@@ -9558,9 +9640,61 @@
           "healthStatus": "downrank-observe",
           "healthReason": "recent-coverage-below-year",
           "computedBy": "python-local-search",
-          "status": "cached",
-          "changeTime": "2026-12-26 18:24:31",
+          "status": "changed",
+          "changeTime": "2026-12-27 18:36:38",
           "changeHistory": [
+            {
+              "changedAt": "2026-12-27 18:36:38",
+              "issue": 361,
+              "beforePool": [
+                "04",
+                "12",
+                "17",
+                "25",
+                "32",
+                "34",
+                "43",
+                "46"
+              ],
+              "afterPool": [
+                "02",
+                "17",
+                "22",
+                "23",
+                "24",
+                "28",
+                "31",
+                "47"
+              ],
+              "beforeCovered": 44,
+              "afterCovered": 47,
+              "beforeHitRate": 61.11,
+              "afterHitRate": 65.28,
+              "kept": [
+                "17"
+              ],
+              "added": [
+                "02",
+                "22",
+                "23",
+                "24",
+                "28",
+                "31",
+                "47"
+              ],
+              "removed": [
+                "04",
+                "12",
+                "25",
+                "32",
+                "34",
+                "43",
+                "46"
+              ],
+              "changeCount": 14,
+              "changeLevel": "rebuild",
+              "reason": "better-completed-window-coverage-pool"
+            },
             {
               "changedAt": "2026-12-26 18:24:31",
               "issue": 360,
@@ -10960,49 +11094,6 @@
               "changeCount": 6,
               "changeLevel": "rebuild",
               "reason": "better-completed-window-coverage-pool"
-            },
-            {
-              "changedAt": "2026-11-24 01:14:58",
-              "issue": 327,
-              "beforePool": [
-                "02",
-                "08",
-                "13",
-                "17",
-                "18",
-                "22",
-                "38",
-                "47"
-              ],
-              "afterPool": [
-                "02",
-                "08",
-                "13",
-                "17",
-                "18",
-                "22",
-                "38",
-                "47"
-              ],
-              "beforeCovered": 43,
-              "afterCovered": 44,
-              "beforeHitRate": 66.15,
-              "afterHitRate": 67.69,
-              "kept": [
-                "02",
-                "08",
-                "13",
-                "17",
-                "18",
-                "22",
-                "38",
-                "47"
-              ],
-              "added": [],
-              "removed": [],
-              "changeCount": 0,
-              "changeLevel": "stable",
-              "reason": "better-completed-window-coverage-pool"
             }
           ]
         }
@@ -12049,7 +12140,7 @@
             {
               "start": 346,
               "end": 350,
-              "count": 6,
+              "count": 7,
               "hits": [
                 {
                   "issue": 346,
@@ -12088,6 +12179,20 @@
               "start": 356,
               "end": 360,
               "count": 5,
+              "hits": [],
+              "covered": false,
+              "poolSnapshot": [
+                "02",
+                "15",
+                "24",
+                "30",
+                "47"
+              ]
+            },
+            {
+              "start": 361,
+              "end": 365,
+              "count": 1,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -13141,7 +13246,7 @@
             {
               "start": 346,
               "end": 350,
-              "count": 6,
+              "count": 7,
               "hits": [
                 {
                   "issue": 346,
@@ -13180,6 +13285,20 @@
               "start": 356,
               "end": 360,
               "count": 5,
+              "hits": [],
+              "covered": false,
+              "poolSnapshot": [
+                "02",
+                "15",
+                "24",
+                "30",
+                "47"
+              ]
+            },
+            {
+              "start": 361,
+              "end": 365,
+              "count": 1,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -14730,7 +14849,7 @@
             {
               "start": 346,
               "end": 350,
-              "count": 46,
+              "count": 47,
               "hits": [
                 {
                   "issue": 346,
@@ -14791,7 +14910,7 @@
             {
               "start": 361,
               "end": 365,
-              "count": 25,
+              "count": 26,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -14843,7 +14962,7 @@
             "44"
           ],
           "computedBy": "python-local-search",
-          "status": "cached",
+          "status": "no-change",
           "changeTime": "2026-09-25 18:06:39",
           "changeHistory": [
             {
@@ -17160,7 +17279,7 @@
             {
               "start": 346,
               "end": 350,
-              "count": 6,
+              "count": 7,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -17191,6 +17310,21 @@
               "start": 356,
               "end": 360,
               "count": 5,
+              "hits": [],
+              "covered": false,
+              "poolSnapshot": [
+                "19",
+                "20",
+                "26",
+                "27",
+                "35",
+                "46"
+              ]
+            },
+            {
+              "start": 361,
+              "end": 365,
+              "count": 1,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -18410,7 +18544,7 @@
             {
               "start": 346,
               "end": 350,
-              "count": 6,
+              "count": 7,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -18441,6 +18575,21 @@
               "start": 356,
               "end": 360,
               "count": 5,
+              "hits": [],
+              "covered": false,
+              "poolSnapshot": [
+                "19",
+                "20",
+                "26",
+                "27",
+                "35",
+                "46"
+              ]
+            },
+            {
+              "start": 361,
+              "end": 365,
+              "count": 1,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -20412,7 +20561,7 @@
             {
               "start": 346,
               "end": 350,
-              "count": 46,
+              "count": 47,
               "hits": [
                 {
                   "issue": 346,
@@ -20487,7 +20636,7 @@
             {
               "start": 361,
               "end": 365,
-              "count": 25,
+              "count": 26,
               "hits": [
                 {
                   "issue": 364,
@@ -20553,7 +20702,7 @@
             "42"
           ],
           "computedBy": "python-local-search",
-          "status": "cached",
+          "status": "no-change",
           "changeTime": "2026-08-18 14:17:44",
           "changeHistory": [
             {
@@ -22057,7 +22206,7 @@
             {
               "start": 346,
               "end": 350,
-              "count": 6,
+              "count": 7,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -22090,6 +22239,22 @@
               "start": 356,
               "end": 360,
               "count": 5,
+              "hits": [],
+              "covered": false,
+              "poolSnapshot": [
+                "02",
+                "10",
+                "15",
+                "19",
+                "28",
+                "30",
+                "43"
+              ]
+            },
+            {
+              "start": 361,
+              "end": 365,
+              "count": 1,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -23405,7 +23570,7 @@
             {
               "start": 346,
               "end": 350,
-              "count": 6,
+              "count": 7,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -23438,6 +23603,22 @@
               "start": 356,
               "end": 360,
               "count": 5,
+              "hits": [],
+              "covered": false,
+              "poolSnapshot": [
+                "02",
+                "10",
+                "15",
+                "19",
+                "28",
+                "30",
+                "43"
+              ]
+            },
+            {
+              "start": 361,
+              "end": 365,
+              "count": 1,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -25789,7 +25970,7 @@
             {
               "start": 346,
               "end": 350,
-              "count": 46,
+              "count": 47,
               "hits": [
                 {
                   "issue": 348,
@@ -25904,7 +26085,7 @@
             {
               "start": 361,
               "end": 365,
-              "count": 25,
+              "count": 26,
               "hits": [
                 {
                   "issue": 362,
@@ -25983,7 +26164,7 @@
             "42"
           ],
           "computedBy": "python-local-search",
-          "status": "cached",
+          "status": "no-change",
           "changeTime": "2026-09-16 17:46:30",
           "changeHistory": [
             {
@@ -29035,7 +29216,7 @@
             {
               "start": 346,
               "end": 350,
-              "count": 6,
+              "count": 7,
               "hits": [
                 {
                   "issue": 346,
@@ -29093,6 +29274,23 @@
                 }
               ],
               "covered": true,
+              "poolSnapshot": [
+                "11",
+                "15",
+                "19",
+                "25",
+                "30",
+                "36",
+                "43",
+                "48"
+              ]
+            },
+            {
+              "start": 361,
+              "end": 365,
+              "count": 1,
+              "hits": [],
+              "covered": false,
               "poolSnapshot": [
                 "11",
                 "15",
@@ -30760,7 +30958,7 @@
             {
               "start": 346,
               "end": 350,
-              "count": 6,
+              "count": 7,
               "hits": [
                 {
                   "issue": 346,
@@ -30818,6 +31016,23 @@
                 }
               ],
               "covered": true,
+              "poolSnapshot": [
+                "11",
+                "15",
+                "19",
+                "25",
+                "30",
+                "36",
+                "43",
+                "48"
+              ]
+            },
+            {
+              "start": 361,
+              "end": 365,
+              "count": 1,
+              "hits": [],
+              "covered": false,
               "poolSnapshot": [
                 "11",
                 "15",
@@ -34029,7 +34244,7 @@
             {
               "start": 346,
               "end": 350,
-              "count": 46,
+              "count": 47,
               "hits": [
                 {
                   "issue": 346,
@@ -34175,7 +34390,7 @@
             {
               "start": 361,
               "end": 365,
-              "count": 25,
+              "count": 26,
               "hits": [
                 {
                   "issue": 364,
@@ -34226,29 +34441,30 @@
           "historyCurrentMiss": 0,
           "historyMaxMiss": 0,
           "historyHitDraws": 225,
-          "intersection": [
-            "25",
-            "43"
-          ],
-          "intersectionCount": 2,
+          "intersection": [],
+          "intersectionCount": 0,
           "crossYearOnly": [
             "11",
             "15",
             "19",
+            "25",
             "30",
             "36",
+            "43",
             "48"
           ],
           "yearOnly": [
-            "04",
-            "12",
+            "02",
             "17",
-            "32",
-            "34",
-            "46"
+            "22",
+            "23",
+            "24",
+            "28",
+            "31",
+            "47"
           ],
           "computedBy": "python-local-search",
-          "status": "cached",
+          "status": "no-change",
           "changeTime": "2026-09-19 16:55:22",
           "changeHistory": [
             {
@@ -35735,9 +35951,9 @@
     {
       "source": "hk",
       "year": "2026",
-      "latestIssue": 136,
-      "computedAt": "2026-12-26 18:47:25",
-      "status": "cached",
+      "latestIssue": 137,
+      "computedAt": "2026-12-27 18:36:38",
+      "status": "changed",
       "pools": [
         {
           "poolSize": 5,
@@ -35759,18 +35975,18 @@
                   "date": "2026-01-10",
                   "matched": [
                     "16",
-                    "22",
-                    "37"
+                    "20",
+                    "22"
                   ]
                 }
               ],
               "covered": true,
               "poolSnapshot": [
                 "16",
+                "20",
                 "22",
-                "25",
                 "28",
-                "37"
+                "32"
               ]
             },
             {
@@ -35791,10 +36007,10 @@
               "covered": true,
               "poolSnapshot": [
                 "16",
+                "20",
                 "22",
-                "25",
                 "28",
-                "37"
+                "32"
               ]
             },
             {
@@ -35805,10 +36021,10 @@
               "covered": false,
               "poolSnapshot": [
                 "16",
+                "20",
                 "22",
-                "25",
                 "28",
-                "37"
+                "32"
               ]
             },
             {
@@ -35822,17 +36038,17 @@
                   "matched": [
                     "22",
                     "28",
-                    "37"
+                    "32"
                   ]
                 }
               ],
               "covered": true,
               "poolSnapshot": [
                 "16",
+                "20",
                 "22",
-                "25",
                 "28",
-                "37"
+                "32"
               ]
             },
             {
@@ -35843,10 +36059,10 @@
               "covered": false,
               "poolSnapshot": [
                 "16",
+                "20",
                 "22",
-                "25",
                 "28",
-                "37"
+                "32"
               ]
             },
             {
@@ -35854,24 +36070,6 @@
               "end": 30,
               "count": 5,
               "hits": [
-                {
-                  "issue": 26,
-                  "date": "2026-03-07",
-                  "matched": [
-                    "22",
-                    "28",
-                    "37"
-                  ]
-                },
-                {
-                  "issue": 27,
-                  "date": "2026-03-10",
-                  "matched": [
-                    "16",
-                    "25",
-                    "37"
-                  ]
-                },
                 {
                   "issue": 29,
                   "date": "2026-03-17",
@@ -35885,38 +36083,58 @@
               "covered": true,
               "poolSnapshot": [
                 "16",
+                "20",
                 "22",
-                "25",
                 "28",
-                "37"
+                "32"
               ]
             },
             {
               "start": 31,
               "end": 35,
               "count": 5,
-              "hits": [],
-              "covered": false,
+              "hits": [
+                {
+                  "issue": 35,
+                  "date": "2026-03-31",
+                  "matched": [
+                    "20",
+                    "28",
+                    "32"
+                  ]
+                }
+              ],
+              "covered": true,
               "poolSnapshot": [
                 "16",
+                "20",
                 "22",
-                "25",
                 "28",
-                "37"
+                "32"
               ]
             },
             {
               "start": 36,
               "end": 40,
               "count": 5,
-              "hits": [],
-              "covered": false,
+              "hits": [
+                {
+                  "issue": 36,
+                  "date": "2026-04-04",
+                  "matched": [
+                    "20",
+                    "28",
+                    "32"
+                  ]
+                }
+              ],
+              "covered": true,
               "poolSnapshot": [
                 "16",
+                "20",
                 "22",
-                "25",
                 "28",
-                "37"
+                "32"
               ]
             },
             {
@@ -35927,34 +36145,24 @@
               "covered": false,
               "poolSnapshot": [
                 "16",
+                "20",
                 "22",
-                "25",
                 "28",
-                "37"
+                "32"
               ]
             },
             {
               "start": 46,
               "end": 50,
               "count": 5,
-              "hits": [
-                {
-                  "issue": 50,
-                  "date": "2026-05-12",
-                  "matched": [
-                    "16",
-                    "22",
-                    "25"
-                  ]
-                }
-              ],
-              "covered": true,
+              "hits": [],
+              "covered": false,
               "poolSnapshot": [
                 "16",
+                "20",
                 "22",
-                "25",
                 "28",
-                "37"
+                "32"
               ]
             },
             {
@@ -35965,10 +36173,10 @@
               "covered": false,
               "poolSnapshot": [
                 "16",
+                "20",
                 "22",
-                "25",
                 "28",
-                "37"
+                "32"
               ]
             },
             {
@@ -35979,10 +36187,10 @@
               "covered": false,
               "poolSnapshot": [
                 "16",
+                "20",
                 "22",
-                "25",
                 "28",
-                "37"
+                "32"
               ]
             },
             {
@@ -35993,24 +36201,34 @@
               "covered": false,
               "poolSnapshot": [
                 "16",
+                "20",
                 "22",
-                "25",
                 "28",
-                "37"
+                "32"
               ]
             },
             {
               "start": 66,
               "end": 70,
               "count": 5,
-              "hits": [],
-              "covered": false,
+              "hits": [
+                {
+                  "issue": 68,
+                  "date": "2026-06-25",
+                  "matched": [
+                    "16",
+                    "20",
+                    "28"
+                  ]
+                }
+              ],
+              "covered": true,
               "poolSnapshot": [
                 "16",
+                "20",
                 "22",
-                "25",
                 "28",
-                "37"
+                "32"
               ]
             },
             {
@@ -36021,10 +36239,10 @@
               "covered": false,
               "poolSnapshot": [
                 "16",
+                "20",
                 "22",
-                "25",
                 "28",
-                "37"
+                "32"
               ]
             },
             {
@@ -36035,10 +36253,10 @@
               "covered": false,
               "poolSnapshot": [
                 "16",
+                "20",
                 "22",
-                "25",
                 "28",
-                "37"
+                "32"
               ]
             },
             {
@@ -36052,41 +36270,31 @@
                   "matched": [
                     "16",
                     "22",
-                    "37"
+                    "32"
                   ]
                 }
               ],
               "covered": true,
               "poolSnapshot": [
                 "16",
+                "20",
                 "22",
-                "25",
                 "28",
-                "37"
+                "32"
               ]
             },
             {
               "start": 86,
               "end": 90,
               "count": 5,
-              "hits": [
-                {
-                  "issue": 89,
-                  "date": "2026-08-15",
-                  "matched": [
-                    "16",
-                    "25",
-                    "28"
-                  ]
-                }
-              ],
-              "covered": true,
+              "hits": [],
+              "covered": false,
               "poolSnapshot": [
                 "16",
+                "20",
                 "22",
-                "25",
                 "28",
-                "37"
+                "32"
               ]
             },
             {
@@ -36097,10 +36305,10 @@
               "covered": false,
               "poolSnapshot": [
                 "16",
+                "20",
                 "22",
-                "25",
                 "28",
-                "37"
+                "32"
               ]
             },
             {
@@ -36111,10 +36319,10 @@
               "covered": false,
               "poolSnapshot": [
                 "16",
+                "20",
                 "22",
-                "25",
                 "28",
-                "37"
+                "32"
               ]
             },
             {
@@ -36125,10 +36333,10 @@
               "covered": false,
               "poolSnapshot": [
                 "16",
+                "20",
                 "22",
-                "25",
                 "28",
-                "37"
+                "32"
               ]
             },
             {
@@ -36139,10 +36347,10 @@
               "covered": false,
               "poolSnapshot": [
                 "16",
+                "20",
                 "22",
-                "25",
                 "28",
-                "37"
+                "32"
               ]
             },
             {
@@ -36218,7 +36426,7 @@
             {
               "start": 136,
               "end": 140,
-              "count": 1,
+              "count": 2,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -36230,21 +36438,55 @@
               ]
             }
           ],
-          "covered": 7,
+          "covered": 8,
           "total": 27,
-          "hitDraws": 9,
-          "hitRate": 25.93,
-          "recentCovered": 1,
+          "hitDraws": 8,
+          "hitRate": 29.63,
+          "recentCovered": 0,
           "recentTotal": 10,
-          "recentHitRate": 10.0,
-          "currentMiss": 9,
-          "maxMiss": 9,
+          "recentHitRate": 0.0,
+          "currentMiss": 10,
+          "maxMiss": 10,
           "healthStatus": "downrank-observe",
-          "healthReason": "two-completed-window-misses",
+          "healthReason": "recent-coverage-below-year",
           "computedBy": "python-local-search",
-          "status": "cached",
-          "changeTime": "2026-12-24 19:41:57",
+          "status": "changed",
+          "changeTime": "2026-12-27 18:36:38",
           "changeHistory": [
+            {
+              "changedAt": "2026-12-27 18:36:38",
+              "issue": 137,
+              "beforePool": [
+                "06",
+                "09",
+                "28",
+                "37",
+                "44"
+              ],
+              "afterPool": [
+                "06",
+                "09",
+                "28",
+                "37",
+                "44"
+              ],
+              "beforeCovered": 7,
+              "afterCovered": 8,
+              "beforeHitRate": 25.93,
+              "afterHitRate": 29.63,
+              "kept": [
+                "06",
+                "09",
+                "28",
+                "37",
+                "44"
+              ],
+              "added": [],
+              "removed": [],
+              "changeCount": 0,
+              "changeLevel": "stable",
+              "reason": "better-completed-window-coverage-pool"
+            },
             {
               "changedAt": "2026-12-24 19:41:57",
               "issue": 136,
@@ -37256,44 +37498,6 @@
               "changeCount": 0,
               "changeLevel": "stable",
               "reason": "better-completed-window-coverage-pool"
-            },
-            {
-              "changedAt": "2026-10-06 19:06:30",
-              "issue": 106,
-              "beforePool": [
-                "16",
-                "22",
-                "25",
-                "28",
-                "37"
-              ],
-              "afterPool": [
-                "16",
-                "20",
-                "22",
-                "28",
-                "32"
-              ],
-              "beforeCovered": 7,
-              "afterCovered": 8,
-              "beforeHitRate": 33.33,
-              "afterHitRate": 38.1,
-              "kept": [
-                "16",
-                "22",
-                "28"
-              ],
-              "added": [
-                "20",
-                "32"
-              ],
-              "removed": [
-                "25",
-                "37"
-              ],
-              "changeCount": 4,
-              "changeLevel": "medium-change",
-              "reason": "better-completed-window-coverage-pool"
             }
           ]
         },
@@ -37312,40 +37516,40 @@
               "start": 1,
               "end": 5,
               "count": 5,
-              "hits": [],
-              "covered": false,
+              "hits": [
+                {
+                  "issue": 2,
+                  "date": "2026-01-06",
+                  "matched": [
+                    "12",
+                    "19",
+                    "28"
+                  ]
+                }
+              ],
+              "covered": true,
               "poolSnapshot": [
-                "05",
-                "07",
                 "12",
-                "15",
-                "34",
-                "37"
+                "19",
+                "20",
+                "28",
+                "31",
+                "44"
               ]
             },
             {
               "start": 6,
               "end": 10,
               "count": 5,
-              "hits": [
-                {
-                  "issue": 7,
-                  "date": "2026-01-17",
-                  "matched": [
-                    "05",
-                    "12",
-                    "15"
-                  ]
-                }
-              ],
-              "covered": true,
+              "hits": [],
+              "covered": false,
               "poolSnapshot": [
-                "05",
-                "07",
                 "12",
-                "15",
-                "34",
-                "37"
+                "19",
+                "20",
+                "28",
+                "31",
+                "44"
               ]
             },
             {
@@ -37355,27 +37559,37 @@
               "hits": [],
               "covered": false,
               "poolSnapshot": [
-                "05",
-                "07",
                 "12",
-                "15",
-                "34",
-                "37"
+                "19",
+                "20",
+                "28",
+                "31",
+                "44"
               ]
             },
             {
               "start": 16,
               "end": 20,
               "count": 5,
-              "hits": [],
-              "covered": false,
+              "hits": [
+                {
+                  "issue": 16,
+                  "date": "2026-02-07",
+                  "matched": [
+                    "12",
+                    "28",
+                    "44"
+                  ]
+                }
+              ],
+              "covered": true,
               "poolSnapshot": [
-                "05",
-                "07",
                 "12",
-                "15",
-                "34",
-                "37"
+                "19",
+                "20",
+                "28",
+                "31",
+                "44"
               ]
             },
             {
@@ -37384,63 +37598,63 @@
               "count": 5,
               "hits": [
                 {
-                  "issue": 23,
-                  "date": "2026-02-28",
+                  "issue": 24,
+                  "date": "2026-03-03",
                   "matched": [
-                    "05",
-                    "15",
-                    "37"
+                    "20",
+                    "31",
+                    "44"
                   ]
                 }
               ],
               "covered": true,
               "poolSnapshot": [
-                "05",
-                "07",
                 "12",
-                "15",
-                "34",
-                "37"
+                "19",
+                "20",
+                "28",
+                "31",
+                "44"
               ]
             },
             {
               "start": 26,
               "end": 30,
               "count": 5,
-              "hits": [
-                {
-                  "issue": 26,
-                  "date": "2026-03-07",
-                  "matched": [
-                    "12",
-                    "15",
-                    "37"
-                  ]
-                }
-              ],
-              "covered": true,
+              "hits": [],
+              "covered": false,
               "poolSnapshot": [
-                "05",
-                "07",
                 "12",
-                "15",
-                "34",
-                "37"
+                "19",
+                "20",
+                "28",
+                "31",
+                "44"
               ]
             },
             {
               "start": 31,
               "end": 35,
               "count": 5,
-              "hits": [],
-              "covered": false,
+              "hits": [
+                {
+                  "issue": 35,
+                  "date": "2026-03-31",
+                  "matched": [
+                    "19",
+                    "20",
+                    "28"
+                  ]
+                }
+              ],
+              "covered": true,
               "poolSnapshot": [
-                "05",
-                "07",
                 "12",
-                "15",
-                "34",
-                "37"
+                "19",
+                "20",
+                "28",
+                "31",
+                "44"
               ]
             },
             {
@@ -37450,27 +37664,37 @@
               "hits": [],
               "covered": false,
               "poolSnapshot": [
-                "05",
-                "07",
                 "12",
-                "15",
-                "34",
-                "37"
+                "19",
+                "20",
+                "28",
+                "31",
+                "44"
               ]
             },
             {
               "start": 41,
               "end": 45,
               "count": 5,
-              "hits": [],
-              "covered": false,
+              "hits": [
+                {
+                  "issue": 41,
+                  "date": "2026-04-16",
+                  "matched": [
+                    "12",
+                    "28",
+                    "44"
+                  ]
+                }
+              ],
+              "covered": true,
               "poolSnapshot": [
-                "05",
-                "07",
                 "12",
-                "15",
-                "34",
-                "37"
+                "19",
+                "20",
+                "28",
+                "31",
+                "44"
               ]
             },
             {
@@ -37480,62 +37704,42 @@
               "hits": [],
               "covered": false,
               "poolSnapshot": [
-                "05",
-                "07",
                 "12",
-                "15",
-                "34",
-                "37"
+                "19",
+                "20",
+                "28",
+                "31",
+                "44"
               ]
             },
             {
               "start": 51,
               "end": 55,
               "count": 5,
-              "hits": [
-                {
-                  "issue": 54,
-                  "date": "2026-05-21",
-                  "matched": [
-                    "05",
-                    "07",
-                    "15"
-                  ]
-                }
-              ],
-              "covered": true,
+              "hits": [],
+              "covered": false,
               "poolSnapshot": [
-                "05",
-                "07",
                 "12",
-                "15",
-                "34",
-                "37"
+                "19",
+                "20",
+                "28",
+                "31",
+                "44"
               ]
             },
             {
               "start": 56,
               "end": 60,
               "count": 5,
-              "hits": [
-                {
-                  "issue": 60,
-                  "date": "2026-06-04",
-                  "matched": [
-                    "07",
-                    "15",
-                    "37"
-                  ]
-                }
-              ],
-              "covered": true,
+              "hits": [],
+              "covered": false,
               "poolSnapshot": [
-                "05",
-                "07",
                 "12",
-                "15",
-                "34",
-                "37"
+                "19",
+                "20",
+                "28",
+                "31",
+                "44"
               ]
             },
             {
@@ -37547,20 +37751,20 @@
                   "issue": 61,
                   "date": "2026-06-06",
                   "matched": [
-                    "05",
                     "12",
-                    "34"
+                    "19",
+                    "20"
                   ]
                 }
               ],
               "covered": true,
               "poolSnapshot": [
-                "05",
-                "07",
                 "12",
-                "15",
-                "34",
-                "37"
+                "19",
+                "20",
+                "28",
+                "31",
+                "44"
               ]
             },
             {
@@ -37569,32 +37773,24 @@
               "count": 5,
               "hits": [
                 {
-                  "issue": 66,
-                  "date": "2026-06-20",
+                  "issue": 68,
+                  "date": "2026-06-25",
                   "matched": [
-                    "05",
-                    "07",
-                    "15"
-                  ]
-                },
-                {
-                  "issue": 69,
-                  "date": "2026-06-28",
-                  "matched": [
-                    "05",
-                    "07",
-                    "37"
+                    "12",
+                    "19",
+                    "20",
+                    "28"
                   ]
                 }
               ],
               "covered": true,
               "poolSnapshot": [
-                "05",
-                "07",
                 "12",
-                "15",
-                "34",
-                "37"
+                "19",
+                "20",
+                "28",
+                "31",
+                "44"
               ]
             },
             {
@@ -37603,23 +37799,23 @@
               "count": 5,
               "hits": [
                 {
-                  "issue": 73,
-                  "date": "2026-07-07",
+                  "issue": 72,
+                  "date": "2026-07-05",
                   "matched": [
-                    "05",
-                    "34",
-                    "37"
+                    "19",
+                    "20",
+                    "31"
                   ]
                 }
               ],
               "covered": true,
               "poolSnapshot": [
-                "05",
-                "07",
                 "12",
-                "15",
-                "34",
-                "37"
+                "19",
+                "20",
+                "28",
+                "31",
+                "44"
               ]
             },
             {
@@ -37628,23 +37824,23 @@
               "count": 5,
               "hits": [
                 {
-                  "issue": 80,
-                  "date": "2026-07-25",
+                  "issue": 76,
+                  "date": "2026-07-14",
                   "matched": [
-                    "05",
-                    "07",
-                    "12"
+                    "19",
+                    "31",
+                    "44"
                   ]
                 }
               ],
               "covered": true,
               "poolSnapshot": [
-                "05",
-                "07",
                 "12",
-                "15",
-                "34",
-                "37"
+                "19",
+                "20",
+                "28",
+                "31",
+                "44"
               ]
             },
             {
@@ -37654,12 +37850,12 @@
               "hits": [],
               "covered": false,
               "poolSnapshot": [
-                "05",
-                "07",
                 "12",
-                "15",
-                "34",
-                "37"
+                "19",
+                "20",
+                "28",
+                "31",
+                "44"
               ]
             },
             {
@@ -37669,12 +37865,12 @@
               "hits": [],
               "covered": false,
               "poolSnapshot": [
-                "05",
-                "07",
                 "12",
-                "15",
-                "34",
-                "37"
+                "19",
+                "20",
+                "28",
+                "31",
+                "44"
               ]
             },
             {
@@ -37683,23 +37879,23 @@
               "count": 5,
               "hits": [
                 {
-                  "issue": 92,
-                  "date": "2026-08-22",
+                  "issue": 94,
+                  "date": "2026-08-27",
                   "matched": [
-                    "07",
                     "12",
-                    "34"
+                    "31",
+                    "44"
                   ]
                 }
               ],
               "covered": true,
               "poolSnapshot": [
-                "05",
-                "07",
                 "12",
-                "15",
-                "34",
-                "37"
+                "19",
+                "20",
+                "28",
+                "31",
+                "44"
               ]
             },
             {
@@ -37709,27 +37905,37 @@
               "hits": [],
               "covered": false,
               "poolSnapshot": [
-                "05",
-                "07",
                 "12",
-                "15",
-                "34",
-                "37"
+                "19",
+                "20",
+                "28",
+                "31",
+                "44"
               ]
             },
             {
               "start": 101,
               "end": 105,
               "count": 5,
-              "hits": [],
-              "covered": false,
+              "hits": [
+                {
+                  "issue": 104,
+                  "date": "2026-09-26",
+                  "matched": [
+                    "28",
+                    "31",
+                    "44"
+                  ]
+                }
+              ],
+              "covered": true,
               "poolSnapshot": [
-                "05",
-                "07",
                 "12",
-                "15",
-                "34",
-                "37"
+                "19",
+                "20",
+                "28",
+                "31",
+                "44"
               ]
             },
             {
@@ -37738,23 +37944,23 @@
               "count": 5,
               "hits": [
                 {
-                  "issue": 108,
-                  "date": "2026-10-10",
+                  "issue": 107,
+                  "date": "2026-10-08",
                   "matched": [
-                    "12",
-                    "34",
-                    "37"
+                    "19",
+                    "31",
+                    "44"
                   ]
                 }
               ],
               "covered": true,
               "poolSnapshot": [
-                "05",
-                "07",
                 "12",
-                "15",
-                "34",
-                "37"
+                "19",
+                "20",
+                "28",
+                "31",
+                "44"
               ]
             },
             {
@@ -37835,7 +38041,7 @@
             {
               "start": 136,
               "end": 140,
-              "count": 1,
+              "count": 2,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -37848,21 +38054,58 @@
               ]
             }
           ],
-          "covered": 11,
+          "covered": 12,
           "total": 27,
           "hitDraws": 12,
-          "hitRate": 40.74,
-          "recentCovered": 2,
+          "hitRate": 44.44,
+          "recentCovered": 3,
           "recentTotal": 10,
-          "recentHitRate": 20.0,
+          "recentHitRate": 30.0,
           "currentMiss": 5,
           "maxMiss": 5,
           "healthStatus": "downrank-observe",
-          "healthReason": "recent-coverage-below-year",
+          "healthReason": "two-completed-window-misses",
           "computedBy": "python-local-search",
-          "status": "cached",
-          "changeTime": "2026-12-24 19:41:57",
+          "status": "changed",
+          "changeTime": "2026-12-27 18:36:38",
           "changeHistory": [
+            {
+              "changedAt": "2026-12-27 18:36:38",
+              "issue": 137,
+              "beforePool": [
+                "18",
+                "28",
+                "31",
+                "32",
+                "44",
+                "45"
+              ],
+              "afterPool": [
+                "18",
+                "28",
+                "31",
+                "32",
+                "44",
+                "45"
+              ],
+              "beforeCovered": 11,
+              "afterCovered": 13,
+              "beforeHitRate": 40.74,
+              "afterHitRate": 48.15,
+              "kept": [
+                "18",
+                "28",
+                "31",
+                "32",
+                "44",
+                "45"
+              ],
+              "added": [],
+              "removed": [],
+              "changeCount": 0,
+              "changeLevel": "stable",
+              "reason": "better-completed-window-coverage-pool"
+            },
             {
               "changedAt": "2026-12-24 19:41:57",
               "issue": 136,
@@ -39021,50 +39264,6 @@
               "changeCount": 0,
               "changeLevel": "stable",
               "reason": "better-completed-window-coverage-pool"
-            },
-            {
-              "changedAt": "2026-10-06 19:06:30",
-              "issue": 106,
-              "beforePool": [
-                "05",
-                "07",
-                "12",
-                "15",
-                "34",
-                "37"
-              ],
-              "afterPool": [
-                "12",
-                "19",
-                "20",
-                "28",
-                "31",
-                "44"
-              ],
-              "beforeCovered": 9,
-              "afterCovered": 11,
-              "beforeHitRate": 42.86,
-              "afterHitRate": 52.38,
-              "kept": [
-                "12"
-              ],
-              "added": [
-                "19",
-                "20",
-                "28",
-                "31",
-                "44"
-              ],
-              "removed": [
-                "05",
-                "07",
-                "15",
-                "34",
-                "37"
-              ],
-              "changeCount": 10,
-              "changeLevel": "rebuild",
-              "reason": "better-completed-window-coverage-pool"
             }
           ]
         },
@@ -39664,7 +39863,7 @@
             {
               "start": 136,
               "end": 140,
-              "count": 1,
+              "count": 2,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -39690,9 +39889,49 @@
           "healthStatus": "downrank-observe",
           "healthReason": "recent-coverage-below-year",
           "computedBy": "python-local-search",
-          "status": "cached",
-          "changeTime": "2026-12-24 19:41:57",
+          "status": "changed",
+          "changeTime": "2026-12-27 18:36:38",
           "changeHistory": [
+            {
+              "changedAt": "2026-12-27 18:36:38",
+              "issue": 137,
+              "beforePool": [
+                "05",
+                "07",
+                "08",
+                "11",
+                "15",
+                "42",
+                "47"
+              ],
+              "afterPool": [
+                "05",
+                "07",
+                "08",
+                "11",
+                "15",
+                "42",
+                "47"
+              ],
+              "beforeCovered": 13,
+              "afterCovered": 16,
+              "beforeHitRate": 48.15,
+              "afterHitRate": 59.26,
+              "kept": [
+                "05",
+                "07",
+                "08",
+                "11",
+                "15",
+                "42",
+                "47"
+              ],
+              "added": [],
+              "removed": [],
+              "changeCount": 0,
+              "changeLevel": "stable",
+              "reason": "better-completed-window-coverage-pool"
+            },
             {
               "changedAt": "2026-12-24 19:41:57",
               "issue": 136,
@@ -40907,46 +41146,6 @@
               "changeCount": 10,
               "changeLevel": "rebuild",
               "reason": "better-completed-window-coverage-pool"
-            },
-            {
-              "changedAt": "2026-10-08 19:26:52",
-              "issue": 107,
-              "beforePool": [
-                "12",
-                "14",
-                "17",
-                "22",
-                "28",
-                "35",
-                "45"
-              ],
-              "afterPool": [
-                "12",
-                "14",
-                "17",
-                "22",
-                "28",
-                "35",
-                "45"
-              ],
-              "beforeCovered": 12,
-              "afterCovered": 13,
-              "beforeHitRate": 57.14,
-              "afterHitRate": 61.9,
-              "kept": [
-                "12",
-                "14",
-                "17",
-                "22",
-                "28",
-                "35",
-                "45"
-              ],
-              "added": [],
-              "removed": [],
-              "changeCount": 0,
-              "changeLevel": "stable",
-              "reason": "better-completed-window-coverage-pool"
             }
           ]
         },
@@ -41624,7 +41823,7 @@
             {
               "start": 136,
               "end": 140,
-              "count": 1,
+              "count": 2,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -41651,9 +41850,52 @@
           "healthStatus": "normal-observe",
           "healthReason": "compound-window-stable",
           "computedBy": "python-local-search",
-          "status": "cached",
-          "changeTime": "2026-12-24 19:41:57",
+          "status": "changed",
+          "changeTime": "2026-12-27 18:36:38",
           "changeHistory": [
+            {
+              "changedAt": "2026-12-27 18:36:38",
+              "issue": 137,
+              "beforePool": [
+                "05",
+                "07",
+                "08",
+                "11",
+                "14",
+                "15",
+                "42",
+                "47"
+              ],
+              "afterPool": [
+                "05",
+                "07",
+                "08",
+                "11",
+                "14",
+                "15",
+                "42",
+                "47"
+              ],
+              "beforeCovered": 18,
+              "afterCovered": 20,
+              "beforeHitRate": 66.67,
+              "afterHitRate": 74.07,
+              "kept": [
+                "05",
+                "07",
+                "08",
+                "11",
+                "14",
+                "15",
+                "42",
+                "47"
+              ],
+              "added": [],
+              "removed": [],
+              "changeCount": 0,
+              "changeLevel": "stable",
+              "reason": "better-completed-window-coverage-pool"
+            },
             {
               "changedAt": "2026-12-24 19:41:57",
               "issue": 136,
@@ -43007,49 +43249,6 @@
               "changeCount": 0,
               "changeLevel": "stable",
               "reason": "better-completed-window-coverage-pool"
-            },
-            {
-              "changedAt": "2026-10-08 19:26:52",
-              "issue": 107,
-              "beforePool": [
-                "04",
-                "05",
-                "07",
-                "09",
-                "14",
-                "26",
-                "31",
-                "47"
-              ],
-              "afterPool": [
-                "04",
-                "05",
-                "07",
-                "09",
-                "14",
-                "26",
-                "31",
-                "47"
-              ],
-              "beforeCovered": 14,
-              "afterCovered": 16,
-              "beforeHitRate": 66.67,
-              "afterHitRate": 76.19,
-              "kept": [
-                "04",
-                "05",
-                "07",
-                "09",
-                "14",
-                "26",
-                "31",
-                "47"
-              ],
-              "added": [],
-              "removed": [],
-              "changeCount": 0,
-              "changeLevel": "stable",
-              "reason": "better-completed-window-coverage-pool"
             }
           ]
         }
@@ -43497,7 +43696,7 @@
             {
               "start": 136,
               "end": 140,
-              "count": 1,
+              "count": 2,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -43952,7 +44151,7 @@
             {
               "start": 136,
               "end": 140,
-              "count": 1,
+              "count": 2,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -44573,7 +44772,7 @@
             {
               "start": 136,
               "end": 140,
-              "count": 11,
+              "count": 12,
               "hits": [
                 {
                   "issue": 138,
@@ -44649,7 +44848,7 @@
             "44"
           ],
           "computedBy": "python-local-search",
-          "status": "cached",
+          "status": "no-change",
           "changeTime": "2026-11-28 21:21:31",
           "changeHistory": [
             {
@@ -46178,7 +46377,7 @@
             {
               "start": 136,
               "end": 140,
-              "count": 1,
+              "count": 2,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -46650,7 +46849,7 @@
             {
               "start": 136,
               "end": 140,
-              "count": 1,
+              "count": 2,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -47412,7 +47611,7 @@
             {
               "start": 136,
               "end": 140,
-              "count": 11,
+              "count": 12,
               "hits": [
                 {
                   "issue": 140,
@@ -47503,7 +47702,7 @@
             "45"
           ],
           "computedBy": "python-local-search",
-          "status": "cached",
+          "status": "no-change",
           "changeTime": "2026-12-11 06:50:44",
           "changeHistory": [
             {
@@ -48363,7 +48562,7 @@
             {
               "start": 136,
               "end": 140,
-              "count": 1,
+              "count": 2,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -48854,7 +49053,7 @@
             {
               "start": 136,
               "end": 140,
-              "count": 1,
+              "count": 2,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -49738,7 +49937,7 @@
             {
               "start": 136,
               "end": 140,
-              "count": 11,
+              "count": 12,
               "hits": [
                 {
                   "issue": 139,
@@ -49832,7 +50031,7 @@
             "42"
           ],
           "computedBy": "python-local-search",
-          "status": "cached",
+          "status": "no-change",
           "changeTime": "2026-12-17 18:39:59",
           "changeHistory": [
             {
@@ -51285,7 +51484,7 @@
             {
               "start": 136,
               "end": 140,
-              "count": 1,
+              "count": 2,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -51856,7 +52055,7 @@
             {
               "start": 136,
               "end": 140,
-              "count": 1,
+              "count": 2,
               "hits": [],
               "covered": false,
               "poolSnapshot": [
@@ -52969,7 +53168,7 @@
             {
               "start": 136,
               "end": 140,
-              "count": 11,
+              "count": 12,
               "hits": [
                 {
                   "issue": 139,
@@ -53069,9 +53268,52 @@
             "42"
           ],
           "computedBy": "python-local-search",
-          "status": "cached",
-          "changeTime": "2026-12-24 19:41:57",
+          "status": "changed",
+          "changeTime": "2026-12-27 18:36:38",
           "changeHistory": [
+            {
+              "changedAt": "2026-12-27 18:36:38",
+              "issue": 137,
+              "beforePool": [
+                "08",
+                "11",
+                "18",
+                "21",
+                "29",
+                "30",
+                "34",
+                "47"
+              ],
+              "afterPool": [
+                "08",
+                "11",
+                "18",
+                "21",
+                "29",
+                "30",
+                "34",
+                "47"
+              ],
+              "beforeCovered": 29,
+              "afterCovered": 29,
+              "beforeHitRate": 100.0,
+              "afterHitRate": 100.0,
+              "kept": [
+                "08",
+                "11",
+                "18",
+                "21",
+                "29",
+                "30",
+                "34",
+                "47"
+              ],
+              "added": [],
+              "removed": [],
+              "changeCount": 0,
+              "changeLevel": "stable",
+              "reason": "better-all-history-compound-pool"
+            },
             {
               "changedAt": "2026-12-24 19:41:57",
               "issue": 136,
