@@ -1,5 +1,5 @@
 window.__HISTORY_PATTERN_STATE__ = {
-  "generatedAt": "2026-12-27 18:50:11",
+  "generatedAt": "2026-12-28 23:32:00",
   "items": [
     {
       "source": "am",
@@ -7,23 +7,23 @@ window.__HISTORY_PATTERN_STATE__ = {
       "currentYear": "2026",
       "pool": [
         "01",
-        "38",
-        "24",
-        "18",
+        "08",
         "10",
-        "27",
-        "13",
-        "19"
+        "24",
+        "26",
+        "38",
+        "37",
+        "09"
       ],
       "postWindowOptimalPool": [
         "01",
-        "38",
-        "24",
-        "18",
-        "10",
-        "20",
         "08",
-        "09"
+        "10",
+        "17",
+        "24",
+        "26",
+        "37",
+        "38"
       ],
       "postWindowStats": {
         "windows": [
@@ -52,7 +52,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "21",
               "37"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2026",
@@ -1104,7 +1104,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "42",
               "46"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2026",
@@ -1178,7 +1178,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "44",
               "45"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2026",
@@ -1237,9 +1237,10 @@ window.__HISTORY_PATTERN_STATE__ = {
             "year": "2026",
             "start": 346,
             "end": 350,
-            "count": 7,
+            "count": 8,
             "nums": [
               "02",
+              "08",
               "13",
               "17",
               "18",
@@ -1278,21 +1279,8 @@ window.__HISTORY_PATTERN_STATE__ = {
             "covered": true
           }
         ],
-        "covered": 69,
+        "covered": 70,
         "misses": [
-          {
-            "year": "2026",
-            "start": 6,
-            "end": 10,
-            "count": 5,
-            "nums": [
-              "04",
-              "19",
-              "21",
-              "37"
-            ],
-            "covered": false
-          },
           {
             "year": "2026",
             "start": 11,
@@ -1309,138 +1297,137 @@ window.__HISTORY_PATTERN_STATE__ = {
           },
           {
             "year": "2026",
-            "start": 326,
-            "end": 330,
+            "start": 306,
+            "end": 310,
             "count": 10,
             "nums": [
-              "02",
-              "06",
+              "09",
+              "13",
               "14",
-              "23",
-              "26",
-              "29",
-              "31",
-              "33",
-              "44",
-              "45"
+              "15",
+              "28",
+              "36",
+              "41",
+              "42",
+              "46"
             ],
             "covered": false
           }
         ],
         "total": 72,
-        "hitRate": 95.83,
+        "hitRate": 97.22,
         "currentMiss": 0,
-        "maxMiss": 2
+        "maxMiss": 1
       },
       "exact": false,
       "method": "rolling-before-window-exact-or-greedy-49c8",
       "validationMode": "rolling-before-window",
-      "computedAt": "2026-12-27 18:50:11",
+      "computedAt": "2026-12-28 23:32:00",
       "latestDraw": {
-        "issue": 361,
-        "date": "2026-12-27",
+        "issue": 362,
+        "date": "2026-12-28",
         "year": "2026",
         "balls": [
           {
             "index": 0,
-            "numberText": "05",
-            "zodiac": "虎",
+            "numberText": "11",
+            "zodiac": "猴",
             "color": "green",
             "colorName": "绿"
           },
           {
             "index": 1,
-            "numberText": "31",
-            "zodiac": "鼠",
-            "color": "blue",
-            "colorName": "蓝"
+            "numberText": "22",
+            "zodiac": "鸡",
+            "color": "green",
+            "colorName": "绿"
           },
           {
             "index": 2,
-            "numberText": "24",
-            "zodiac": "羊",
+            "numberText": "08",
+            "zodiac": "猪",
             "color": "red",
             "colorName": "红"
           },
           {
             "index": 3,
-            "numberText": "06",
+            "numberText": "42",
             "zodiac": "牛",
-            "color": "green",
-            "colorName": "绿"
+            "color": "blue",
+            "colorName": "蓝"
           },
           {
             "index": 4,
-            "numberText": "17",
-            "zodiac": "虎",
+            "numberText": "03",
+            "zodiac": "龙",
+            "color": "blue",
+            "colorName": "蓝"
+          },
+          {
+            "index": 5,
+            "numberText": "16",
+            "zodiac": "兔",
             "color": "green",
             "colorName": "绿"
           },
           {
-            "index": 5,
-            "numberText": "12",
-            "zodiac": "羊",
-            "color": "red",
-            "colorName": "红"
-          },
-          {
             "index": 6,
-            "numberText": "30",
-            "zodiac": "牛",
-            "color": "red",
-            "colorName": "红"
+            "numberText": "49",
+            "zodiac": "马",
+            "color": "green",
+            "colorName": "绿"
           }
         ],
         "regular": [
           {
             "index": 0,
-            "numberText": "05",
-            "zodiac": "虎",
+            "numberText": "11",
+            "zodiac": "猴",
             "color": "green",
             "colorName": "绿"
           },
           {
             "index": 1,
-            "numberText": "31",
-            "zodiac": "鼠",
-            "color": "blue",
-            "colorName": "蓝"
+            "numberText": "22",
+            "zodiac": "鸡",
+            "color": "green",
+            "colorName": "绿"
           },
           {
             "index": 2,
-            "numberText": "24",
-            "zodiac": "羊",
+            "numberText": "08",
+            "zodiac": "猪",
             "color": "red",
             "colorName": "红"
           },
           {
             "index": 3,
-            "numberText": "06",
+            "numberText": "42",
             "zodiac": "牛",
-            "color": "green",
-            "colorName": "绿"
+            "color": "blue",
+            "colorName": "蓝"
           },
           {
             "index": 4,
-            "numberText": "17",
-            "zodiac": "虎",
-            "color": "green",
-            "colorName": "绿"
+            "numberText": "03",
+            "zodiac": "龙",
+            "color": "blue",
+            "colorName": "蓝"
           },
           {
             "index": 5,
-            "numberText": "12",
-            "zodiac": "羊",
-            "color": "red",
-            "colorName": "红"
+            "numberText": "16",
+            "zodiac": "兔",
+            "color": "green",
+            "colorName": "绿"
           }
         ],
         "special": {
           "index": 6,
-          "numberText": "30",
-          "zodiac": "牛",
-          "color": "red",
-          "colorName": "红"
+          "numberText": "49",
+          "zodiac": "马",
+          "color": "green",
+          "colorName": "绿"
         }
       },
       "yearPools": [
@@ -1448,18 +1435,18 @@ window.__HISTORY_PATTERN_STATE__ = {
           "year": "2026",
           "pool": [
             "01",
-            "38",
-            "24",
-            "18",
-            "10",
-            "20",
             "08",
-            "09"
+            "10",
+            "17",
+            "24",
+            "26",
+            "37",
+            "38"
           ],
           "exact": false,
-          "covered": 52,
+          "covered": 53,
           "total": 72,
-          "hitRate": 72.22,
+          "hitRate": 73.61,
           "currentMiss": 1,
           "maxMiss": 2
         }
@@ -1468,18 +1455,18 @@ window.__HISTORY_PATTERN_STATE__ = {
         "year": "2026",
         "start": 361,
         "end": 365,
-        "count": 1,
+        "count": 2,
         "expected": 5,
         "covered": false,
         "pool": [
           "01",
-          "38",
-          "24",
-          "18",
-          "10",
-          "20",
           "08",
-          "09"
+          "10",
+          "17",
+          "24",
+          "26",
+          "37",
+          "38"
         ],
         "poolBasis": "before-current-window",
         "displayMode": "active-window",
@@ -1487,13 +1474,13 @@ window.__HISTORY_PATTERN_STATE__ = {
         "postWindowOptimal": {
           "pool": [
             "01",
-            "38",
-            "24",
-            "18",
-            "10",
-            "20",
             "08",
-            "09"
+            "10",
+            "17",
+            "24",
+            "26",
+            "37",
+            "38"
           ],
           "covered": false,
           "hits": []
@@ -1504,6 +1491,11 @@ window.__HISTORY_PATTERN_STATE__ = {
             "issue": 361,
             "date": "2026-12-27",
             "num": "30"
+          },
+          {
+            "issue": 362,
+            "date": "2026-12-28",
+            "num": "49"
           }
         ]
       },
@@ -3683,9 +3675,10 @@ window.__HISTORY_PATTERN_STATE__ = {
           "year": "2026",
           "start": 346,
           "end": 350,
-          "count": 7,
+          "count": 8,
           "nums": [
             "02",
+            "08",
             "13",
             "17",
             "18",
@@ -3704,8 +3697,10 @@ window.__HISTORY_PATTERN_STATE__ = {
             "09"
           ],
           "poolBasis": "before-window",
-          "covered": false,
-          "hits": []
+          "covered": true,
+          "hits": [
+            "08"
+          ]
         },
         {
           "year": "2026",
@@ -3721,13 +3716,13 @@ window.__HISTORY_PATTERN_STATE__ = {
           ],
           "pool": [
             "01",
-            "38",
             "08",
-            "02",
             "10",
+            "17",
+            "26",
             "24",
-            "49",
-            "09"
+            "37",
+            "38"
           ],
           "poolBasis": "before-window",
           "covered": true,
@@ -3749,13 +3744,13 @@ window.__HISTORY_PATTERN_STATE__ = {
           ],
           "pool": [
             "01",
-            "38",
-            "24",
-            "18",
+            "08",
             "10",
-            "27",
-            "13",
-            "19"
+            "24",
+            "26",
+            "38",
+            "37",
+            "09"
           ],
           "poolBasis": "before-window",
           "covered": false,
@@ -5938,9 +5933,10 @@ window.__HISTORY_PATTERN_STATE__ = {
           "year": "2026",
           "start": 346,
           "end": 350,
-          "count": 7,
+          "count": 8,
           "nums": [
             "02",
+            "08",
             "13",
             "17",
             "18",
@@ -5959,8 +5955,10 @@ window.__HISTORY_PATTERN_STATE__ = {
             "09"
           ],
           "poolBasis": "before-window",
-          "covered": false,
-          "hits": []
+          "covered": true,
+          "hits": [
+            "08"
+          ]
         },
         {
           "year": "2026",
@@ -5976,13 +5974,13 @@ window.__HISTORY_PATTERN_STATE__ = {
           ],
           "pool": [
             "01",
-            "38",
             "08",
-            "02",
             "10",
+            "17",
+            "26",
             "24",
-            "49",
-            "09"
+            "37",
+            "38"
           ],
           "poolBasis": "before-window",
           "covered": true,
@@ -6004,20 +6002,20 @@ window.__HISTORY_PATTERN_STATE__ = {
           ],
           "pool": [
             "01",
-            "38",
-            "24",
-            "18",
+            "08",
             "10",
-            "27",
-            "13",
-            "19"
+            "24",
+            "26",
+            "38",
+            "37",
+            "09"
           ],
           "poolBasis": "before-window",
           "covered": false,
           "hits": []
         }
       ],
-      "covered": 52,
+      "covered": 53,
       "misses": [
         {
           "year": "2026",
@@ -6548,34 +6546,6 @@ window.__HISTORY_PATTERN_STATE__ = {
         },
         {
           "year": "2026",
-          "start": 346,
-          "end": 350,
-          "count": 7,
-          "nums": [
-            "02",
-            "13",
-            "17",
-            "18",
-            "19",
-            "23",
-            "48"
-          ],
-          "pool": [
-            "01",
-            "38",
-            "08",
-            "10",
-            "24",
-            "26",
-            "37",
-            "09"
-          ],
-          "poolBasis": "before-window",
-          "covered": false,
-          "hits": []
-        },
-        {
-          "year": "2026",
           "start": 356,
           "end": 360,
           "count": 5,
@@ -6588,13 +6558,13 @@ window.__HISTORY_PATTERN_STATE__ = {
           ],
           "pool": [
             "01",
-            "38",
-            "24",
-            "18",
+            "08",
             "10",
-            "27",
-            "13",
-            "19"
+            "24",
+            "26",
+            "38",
+            "37",
+            "09"
           ],
           "poolBasis": "before-window",
           "covered": false,
@@ -6602,7 +6572,7 @@ window.__HISTORY_PATTERN_STATE__ = {
         }
       ],
       "total": 72,
-      "hitRate": 72.22,
+      "hitRate": 73.61,
       "currentMiss": 1,
       "maxMiss": 2
     },
@@ -6615,20 +6585,20 @@ window.__HISTORY_PATTERN_STATE__ = {
         "49",
         "10",
         "01",
-        "46",
         "08",
-        "45",
-        "05"
+        "05",
+        "14",
+        "30"
       ],
       "postWindowOptimalPool": [
         "39",
         "49",
         "10",
         "01",
-        "46",
-        "11",
         "08",
-        "09"
+        "05",
+        "45",
+        "30"
       ],
       "postWindowStats": {
         "windows": [
@@ -6658,7 +6628,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "26",
               "47"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2020",
@@ -6672,7 +6642,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "22",
               "27"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2020",
@@ -6726,7 +6696,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "30",
               "34"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2020",
@@ -6835,7 +6805,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "35",
               "41"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2020",
@@ -6902,7 +6872,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "37",
               "40"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2020",
@@ -6916,7 +6886,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "43",
               "45"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2020",
@@ -6956,7 +6926,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "33",
               "46"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2020",
@@ -7023,7 +6993,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "31",
               "41"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2020",
@@ -7037,7 +7007,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "41",
               "45"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2020",
@@ -7051,7 +7021,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "19",
               "46"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2020",
@@ -7078,7 +7048,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "44",
               "46"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2020",
@@ -7105,7 +7075,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "44",
               "46"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2020",
@@ -7160,7 +7130,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "36",
               "41"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2020",
@@ -7173,7 +7143,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "32",
               "34"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2020",
@@ -7228,7 +7198,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "24",
               "48"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2020",
@@ -7255,7 +7225,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "26",
               "41"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2021",
@@ -7352,7 +7322,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "27",
               "33"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2021",
@@ -7380,7 +7350,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "33",
               "48"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2021",
@@ -7616,7 +7586,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "31",
               "48"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2021",
@@ -7643,7 +7613,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "46",
               "48"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2021",
@@ -7671,7 +7641,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "36",
               "37"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2021",
@@ -7726,7 +7696,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "34",
               "41"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2021",
@@ -7795,7 +7765,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "28",
               "42"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2021",
@@ -7962,7 +7932,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "28",
               "47"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2021",
@@ -8003,7 +7973,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "44",
               "46"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2021",
@@ -8017,7 +7987,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "34",
               "48"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2021",
@@ -8031,7 +8001,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "26",
               "46"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2021",
@@ -8059,7 +8029,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "37",
               "41"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2021",
@@ -8086,7 +8056,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "34",
               "42"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2021",
@@ -8114,7 +8084,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "41",
               "45"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2021",
@@ -8156,7 +8126,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "38",
               "44"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2021",
@@ -8225,7 +8195,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "43",
               "45"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2021",
@@ -8239,7 +8209,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "44",
               "46"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2021",
@@ -8459,7 +8429,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "32",
               "42"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2022",
@@ -8473,7 +8443,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "31",
               "46"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2022",
@@ -8487,7 +8457,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "26",
               "45"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2022",
@@ -8583,7 +8553,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "34",
               "46"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2022",
@@ -8597,7 +8567,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "46",
               "48"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2022",
@@ -8611,7 +8581,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "47",
               "48"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2022",
@@ -8625,7 +8595,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "40",
               "45"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2022",
@@ -8832,7 +8802,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "30",
               "48"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2022",
@@ -8955,7 +8925,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "38",
               "43"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2022",
@@ -9093,7 +9063,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "44",
               "48"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2022",
@@ -9133,7 +9103,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "38",
               "44"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2022",
@@ -9173,7 +9143,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "29",
               "45"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2022",
@@ -9214,7 +9184,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "41",
               "45"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2022",
@@ -9282,7 +9252,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "26",
               "47"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2023",
@@ -9351,7 +9321,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "47",
               "48"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2023",
@@ -9393,7 +9363,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "23",
               "30"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2023",
@@ -9434,7 +9404,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "32",
               "46"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2023",
@@ -9476,7 +9446,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "21",
               "37"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2023",
@@ -9503,7 +9473,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "30",
               "31"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2023",
@@ -9600,7 +9570,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "35",
               "42"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2023",
@@ -9614,7 +9584,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "31",
               "35"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2023",
@@ -9627,7 +9597,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "09",
               "43"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2023",
@@ -9655,7 +9625,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "29",
               "37"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2023",
@@ -9683,7 +9653,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "19",
               "30"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2023",
@@ -9819,7 +9789,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "11",
               "25"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2023",
@@ -9902,7 +9872,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "13",
               "45"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2023",
@@ -9971,7 +9941,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "34",
               "36"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2023",
@@ -10221,7 +10191,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "37",
               "46"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2023",
@@ -10291,7 +10261,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "46",
               "47"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2024",
@@ -10305,7 +10275,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "33",
               "37"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2024",
@@ -10415,7 +10385,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "25",
               "31"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2024",
@@ -10484,7 +10454,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "38",
               "44"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2024",
@@ -10497,7 +10467,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "22",
               "35"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2024",
@@ -10755,7 +10725,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "43",
               "45"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2024",
@@ -10913,7 +10883,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "43",
               "45"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2024",
@@ -11019,7 +10989,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "37",
               "44"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2024",
@@ -11076,7 +11046,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "31",
               "32"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2024",
@@ -11093,7 +11063,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "36",
               "47"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2024",
@@ -11198,7 +11168,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "46",
               "47"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2024",
@@ -11324,7 +11294,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "41",
               "44"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2024",
@@ -11359,7 +11329,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "23",
               "41"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2024",
@@ -11462,7 +11432,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "21",
               "46"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2024",
@@ -11490,7 +11460,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "24",
               "30"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2025",
@@ -11546,7 +11516,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "33",
               "43"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2025",
@@ -11562,7 +11532,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "38",
               "40"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2025",
@@ -11671,7 +11641,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "31",
               "42"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2025",
@@ -11888,7 +11858,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "45",
               "47"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2025",
@@ -12073,7 +12043,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "41",
               "47"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2025",
@@ -12127,7 +12097,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "45",
               "48"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2025",
@@ -12455,7 +12425,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "47",
               "48"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2025",
@@ -12490,7 +12460,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "45",
               "47"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2025",
@@ -12527,7 +12497,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "44",
               "47"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2025",
@@ -12635,7 +12605,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "40",
               "47"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2025",
@@ -12965,7 +12935,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "40",
               "48"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2026",
@@ -13037,7 +13007,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "38",
               "43"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2026",
@@ -13428,7 +13398,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "29",
               "37"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2026",
@@ -13792,7 +13762,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "36",
               "42"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2026",
@@ -13846,7 +13816,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "42",
               "46"
             ],
-            "covered": true
+            "covered": false
           },
           {
             "year": "2026",
@@ -13920,7 +13890,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "44",
               "45"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2026",
@@ -13979,9 +13949,10 @@ window.__HISTORY_PATTERN_STATE__ = {
             "year": "2026",
             "start": 346,
             "end": 350,
-            "count": 7,
+            "count": 8,
             "nums": [
               "02",
+              "08",
               "13",
               "17",
               "18",
@@ -13989,7 +13960,7 @@ window.__HISTORY_PATTERN_STATE__ = {
               "23",
               "48"
             ],
-            "covered": false
+            "covered": true
           },
           {
             "year": "2026",
@@ -14020,7 +13991,7 @@ window.__HISTORY_PATTERN_STATE__ = {
             "covered": true
           }
         ],
-        "covered": 372,
+        "covered": 377,
         "misses": [
           {
             "year": "2020",
@@ -14033,6 +14004,34 @@ window.__HISTORY_PATTERN_STATE__ = {
               "17",
               "28",
               "48"
+            ],
+            "covered": false
+          },
+          {
+            "year": "2020",
+            "start": 136,
+            "end": 140,
+            "count": 5,
+            "nums": [
+              "11",
+              "16",
+              "24",
+              "26",
+              "47"
+            ],
+            "covered": false
+          },
+          {
+            "year": "2020",
+            "start": 141,
+            "end": 145,
+            "count": 5,
+            "nums": [
+              "04",
+              "06",
+              "11",
+              "22",
+              "27"
             ],
             "covered": false
           },
@@ -14065,19 +14064,6 @@ window.__HISTORY_PATTERN_STATE__ = {
           },
           {
             "year": "2020",
-            "start": 161,
-            "end": 165,
-            "count": 5,
-            "nums": [
-              "05",
-              "27",
-              "30",
-              "34"
-            ],
-            "covered": false
-          },
-          {
-            "year": "2020",
             "start": 196,
             "end": 200,
             "count": 5,
@@ -14086,19 +14072,6 @@ window.__HISTORY_PATTERN_STATE__ = {
               "14",
               "31",
               "34"
-            ],
-            "covered": false
-          },
-          {
-            "year": "2020",
-            "start": 201,
-            "end": 205,
-            "count": 5,
-            "nums": [
-              "17",
-              "30",
-              "35",
-              "41"
             ],
             "covered": false
           },
@@ -14131,27 +14104,15 @@ window.__HISTORY_PATTERN_STATE__ = {
           },
           {
             "year": "2020",
-            "start": 226,
-            "end": 230,
+            "start": 246,
+            "end": 250,
             "count": 5,
             "nums": [
-              "05",
-              "37",
-              "40"
-            ],
-            "covered": false
-          },
-          {
-            "year": "2020",
-            "start": 231,
-            "end": 235,
-            "count": 5,
-            "nums": [
-              "04",
               "21",
-              "28",
-              "43",
-              "45"
+              "22",
+              "29",
+              "33",
+              "46"
             ],
             "covered": false
           },
@@ -14171,55 +14132,41 @@ window.__HISTORY_PATTERN_STATE__ = {
           },
           {
             "year": "2020",
-            "start": 271,
-            "end": 275,
+            "start": 281,
+            "end": 285,
             "count": 5,
             "nums": [
-              "05",
-              "28",
-              "31",
-              "41"
+              "02",
+              "03",
+              "13",
+              "19",
+              "46"
             ],
             "covered": false
           },
           {
             "year": "2020",
-            "start": 276,
-            "end": 280,
+            "start": 291,
+            "end": 295,
             "count": 5,
             "nums": [
-              "28",
-              "31",
-              "35",
-              "41",
-              "45"
-            ],
-            "covered": false
-          },
-          {
-            "year": "2020",
-            "start": 321,
-            "end": 325,
-            "count": 5,
-            "nums": [
-              "20",
-              "29",
-              "30",
-              "36",
-              "41"
-            ],
-            "covered": false
-          },
-          {
-            "year": "2020",
-            "start": 326,
-            "end": 330,
-            "count": 5,
-            "nums": [
-              "05",
+              "24",
               "25",
-              "32",
-              "34"
+              "44",
+              "46"
+            ],
+            "covered": false
+          },
+          {
+            "year": "2020",
+            "start": 301,
+            "end": 305,
+            "count": 5,
+            "nums": [
+              "23",
+              "24",
+              "44",
+              "46"
             ],
             "covered": false
           },
@@ -14233,6 +14180,33 @@ window.__HISTORY_PATTERN_STATE__ = {
               "07",
               "12",
               "35",
+              "41"
+            ],
+            "covered": false
+          },
+          {
+            "year": "2020",
+            "start": 346,
+            "end": 350,
+            "count": 5,
+            "nums": [
+              "09",
+              "13",
+              "24",
+              "48"
+            ],
+            "covered": false
+          },
+          {
+            "year": "2021",
+            "start": 1,
+            "end": 5,
+            "count": 5,
+            "nums": [
+              "02",
+              "09",
+              "22",
+              "26",
               "41"
             ],
             "covered": false
@@ -14252,6 +14226,20 @@ window.__HISTORY_PATTERN_STATE__ = {
           },
           {
             "year": "2021",
+            "start": 36,
+            "end": 40,
+            "count": 5,
+            "nums": [
+              "06",
+              "11",
+              "14",
+              "27",
+              "33"
+            ],
+            "covered": false
+          },
+          {
+            "year": "2021",
             "start": 41,
             "end": 45,
             "count": 5,
@@ -14261,6 +14249,20 @@ window.__HISTORY_PATTERN_STATE__ = {
               "31",
               "42",
               "47"
+            ],
+            "covered": false
+          },
+          {
+            "year": "2021",
+            "start": 46,
+            "end": 50,
+            "count": 5,
+            "nums": [
+              "11",
+              "24",
+              "28",
+              "33",
+              "48"
             ],
             "covered": false
           },
@@ -14293,15 +14295,29 @@ window.__HISTORY_PATTERN_STATE__ = {
           },
           {
             "year": "2021",
-            "start": 131,
-            "end": 135,
+            "start": 141,
+            "end": 145,
             "count": 5,
             "nums": [
-              "03",
-              "07",
-              "30",
+              "28",
               "31",
+              "42",
+              "46",
               "48"
+            ],
+            "covered": false
+          },
+          {
+            "year": "2021",
+            "start": 151,
+            "end": 155,
+            "count": 5,
+            "nums": [
+              "09",
+              "22",
+              "31",
+              "36",
+              "37"
             ],
             "covered": false
           },
@@ -14321,6 +14337,19 @@ window.__HISTORY_PATTERN_STATE__ = {
           },
           {
             "year": "2021",
+            "start": 171,
+            "end": 175,
+            "count": 5,
+            "nums": [
+              "09",
+              "12",
+              "34",
+              "41"
+            ],
+            "covered": false
+          },
+          {
+            "year": "2021",
             "start": 191,
             "end": 195,
             "count": 5,
@@ -14329,6 +14358,20 @@ window.__HISTORY_PATTERN_STATE__ = {
               "14",
               "23",
               "43"
+            ],
+            "covered": false
+          },
+          {
+            "year": "2021",
+            "start": 196,
+            "end": 200,
+            "count": 5,
+            "nums": [
+              "07",
+              "11",
+              "14",
+              "28",
+              "42"
             ],
             "covered": false
           },
@@ -14389,43 +14432,28 @@ window.__HISTORY_PATTERN_STATE__ = {
           },
           {
             "year": "2021",
-            "start": 256,
-            "end": 260,
+            "start": 271,
+            "end": 275,
             "count": 5,
             "nums": [
-              "05",
-              "16",
-              "19",
-              "28",
-              "47"
+              "06",
+              "33",
+              "44",
+              "46"
             ],
             "covered": false
           },
           {
             "year": "2021",
-            "start": 276,
-            "end": 280,
+            "start": 281,
+            "end": 285,
             "count": 5,
             "nums": [
-              "02",
-              "05",
-              "19",
-              "34",
-              "48"
-            ],
-            "covered": false
-          },
-          {
-            "year": "2021",
-            "start": 291,
-            "end": 295,
-            "count": 5,
-            "nums": [
-              "24",
-              "30",
-              "32",
-              "37",
-              "41"
+              "03",
+              "14",
+              "23",
+              "26",
+              "46"
             ],
             "covered": false
           },
@@ -14444,57 +14472,15 @@ window.__HISTORY_PATTERN_STATE__ = {
           },
           {
             "year": "2021",
-            "start": 301,
-            "end": 305,
+            "start": 356,
+            "end": 360,
             "count": 5,
             "nums": [
-              "03",
-              "25",
-              "30",
-              "34",
-              "42"
-            ],
-            "covered": false
-          },
-          {
-            "year": "2021",
-            "start": 311,
-            "end": 315,
-            "count": 5,
-            "nums": [
-              "06",
               "17",
-              "25",
-              "41",
-              "45"
-            ],
-            "covered": false
-          },
-          {
-            "year": "2021",
-            "start": 326,
-            "end": 330,
-            "count": 5,
-            "nums": [
-              "06",
-              "30",
-              "35",
-              "38",
-              "44"
-            ],
-            "covered": false
-          },
-          {
-            "year": "2021",
-            "start": 351,
-            "end": 355,
-            "count": 5,
-            "nums": [
-              "14",
-              "18",
-              "25",
-              "43",
-              "45"
+              "22",
+              "32",
+              "44",
+              "46"
             ],
             "covered": false
           },
@@ -14540,29 +14526,15 @@ window.__HISTORY_PATTERN_STATE__ = {
           },
           {
             "year": "2022",
-            "start": 71,
-            "end": 75,
+            "start": 76,
+            "end": 80,
             "count": 5,
             "nums": [
-              "02",
-              "19",
-              "30",
-              "32",
-              "42"
-            ],
-            "covered": false
-          },
-          {
-            "year": "2022",
-            "start": 81,
-            "end": 85,
-            "count": 5,
-            "nums": [
-              "04",
-              "06",
-              "13",
-              "26",
-              "45"
+              "22",
+              "23",
+              "28",
+              "31",
+              "46"
             ],
             "covered": false
           },
@@ -14582,29 +14554,28 @@ window.__HISTORY_PATTERN_STATE__ = {
           },
           {
             "year": "2022",
-            "start": 126,
-            "end": 130,
+            "start": 116,
+            "end": 120,
             "count": 5,
             "nums": [
-              "12",
-              "42",
-              "45",
-              "47",
-              "48"
+              "16",
+              "32",
+              "34",
+              "46"
             ],
             "covered": false
           },
           {
             "year": "2022",
-            "start": 131,
-            "end": 135,
+            "start": 121,
+            "end": 125,
             "count": 5,
             "nums": [
-              "03",
-              "19",
-              "27",
-              "40",
-              "45"
+              "16",
+              "17",
+              "36",
+              "46",
+              "48"
             ],
             "covered": false
           },
@@ -14693,20 +14664,6 @@ window.__HISTORY_PATTERN_STATE__ = {
           },
           {
             "year": "2022",
-            "start": 206,
-            "end": 210,
-            "count": 5,
-            "nums": [
-              "12",
-              "18",
-              "19",
-              "30",
-              "48"
-            ],
-            "covered": false
-          },
-          {
-            "year": "2022",
             "start": 216,
             "end": 220,
             "count": 5,
@@ -14734,20 +14691,6 @@ window.__HISTORY_PATTERN_STATE__ = {
           },
           {
             "year": "2022",
-            "start": 251,
-            "end": 255,
-            "count": 5,
-            "nums": [
-              "05",
-              "20",
-              "25",
-              "38",
-              "43"
-            ],
-            "covered": false
-          },
-          {
-            "year": "2022",
             "start": 276,
             "end": 280,
             "count": 5,
@@ -14762,15 +14705,28 @@ window.__HISTORY_PATTERN_STATE__ = {
           },
           {
             "year": "2022",
-            "start": 331,
-            "end": 335,
+            "start": 301,
+            "end": 305,
             "count": 5,
             "nums": [
-              "20",
-              "24",
-              "26",
-              "29",
-              "45"
+              "02",
+              "09",
+              "23",
+              "44",
+              "48"
+            ],
+            "covered": false
+          },
+          {
+            "year": "2022",
+            "start": 316,
+            "end": 320,
+            "count": 5,
+            "nums": [
+              "03",
+              "11",
+              "38",
+              "44"
             ],
             "covered": false
           },
@@ -14788,16 +14744,15 @@ window.__HISTORY_PATTERN_STATE__ = {
             "covered": false
           },
           {
-            "year": "2022",
-            "start": 346,
-            "end": 350,
+            "year": "2023",
+            "start": 6,
+            "end": 10,
             "count": 5,
             "nums": [
+              "06",
+              "09",
               "26",
-              "33",
-              "36",
-              "41",
-              "45"
+              "47"
             ],
             "covered": false
           },
@@ -14817,42 +14772,27 @@ window.__HISTORY_PATTERN_STATE__ = {
           },
           {
             "year": "2023",
-            "start": 46,
-            "end": 50,
+            "start": 31,
+            "end": 35,
             "count": 5,
             "nums": [
-              "02",
-              "12",
-              "13",
-              "23",
-              "30"
+              "04",
+              "11",
+              "47",
+              "48"
             ],
             "covered": false
           },
           {
             "year": "2023",
-            "start": 76,
-            "end": 80,
+            "start": 61,
+            "end": 65,
             "count": 5,
             "nums": [
-              "05",
-              "07",
-              "19",
-              "21",
-              "37"
-            ],
-            "covered": false
-          },
-          {
-            "year": "2023",
-            "start": 86,
-            "end": 90,
-            "count": 5,
-            "nums": [
-              "06",
+              "09",
               "27",
-              "30",
-              "31"
+              "32",
+              "46"
             ],
             "covered": false
           },
@@ -14871,43 +14811,28 @@ window.__HISTORY_PATTERN_STATE__ = {
           },
           {
             "year": "2023",
-            "start": 121,
-            "end": 125,
+            "start": 126,
+            "end": 130,
             "count": 5,
             "nums": [
+              "02",
+              "11",
               "21",
-              "22",
-              "30",
-              "35",
-              "42"
+              "31",
+              "35"
             ],
             "covered": false
           },
           {
             "year": "2023",
-            "start": 141,
-            "end": 145,
+            "start": 131,
+            "end": 135,
             "count": 5,
             "nums": [
-              "05",
               "06",
-              "17",
-              "29",
-              "37"
-            ],
-            "covered": false
-          },
-          {
-            "year": "2023",
-            "start": 151,
-            "end": 155,
-            "count": 5,
-            "nums": [
-              "03",
               "07",
-              "12",
-              "19",
-              "30"
+              "09",
+              "43"
             ],
             "covered": false
           },
@@ -14941,6 +14866,19 @@ window.__HISTORY_PATTERN_STATE__ = {
           },
           {
             "year": "2023",
+            "start": 201,
+            "end": 205,
+            "count": 5,
+            "nums": [
+              "03",
+              "04",
+              "11",
+              "25"
+            ],
+            "covered": false
+          },
+          {
+            "year": "2023",
             "start": 226,
             "end": 230,
             "count": 5,
@@ -14950,19 +14888,6 @@ window.__HISTORY_PATTERN_STATE__ = {
               "29",
               "33",
               "36"
-            ],
-            "covered": false
-          },
-          {
-            "year": "2023",
-            "start": 231,
-            "end": 235,
-            "count": 5,
-            "nums": [
-              "04",
-              "12",
-              "13",
-              "45"
             ],
             "covered": false
           },
@@ -15004,6 +14929,20 @@ window.__HISTORY_PATTERN_STATE__ = {
               "14",
               "21",
               "29"
+            ],
+            "covered": false
+          },
+          {
+            "year": "2023",
+            "start": 256,
+            "end": 260,
+            "count": 5,
+            "nums": [
+              "09",
+              "17",
+              "29",
+              "34",
+              "36"
             ],
             "covered": false
           },
@@ -15077,6 +15016,48 @@ window.__HISTORY_PATTERN_STATE__ = {
             "covered": false
           },
           {
+            "year": "2023",
+            "start": 346,
+            "end": 350,
+            "count": 5,
+            "nums": [
+              "09",
+              "14",
+              "28",
+              "37",
+              "46"
+            ],
+            "covered": false
+          },
+          {
+            "year": "2024",
+            "start": 6,
+            "end": 10,
+            "count": 5,
+            "nums": [
+              "13",
+              "28",
+              "36",
+              "46",
+              "47"
+            ],
+            "covered": false
+          },
+          {
+            "year": "2024",
+            "start": 11,
+            "end": 15,
+            "count": 5,
+            "nums": [
+              "11",
+              "12",
+              "17",
+              "33",
+              "37"
+            ],
+            "covered": false
+          },
+          {
             "year": "2024",
             "start": 16,
             "end": 20,
@@ -15105,6 +15086,19 @@ window.__HISTORY_PATTERN_STATE__ = {
           },
           {
             "year": "2024",
+            "start": 51,
+            "end": 55,
+            "count": 5,
+            "nums": [
+              "09",
+              "12",
+              "25",
+              "31"
+            ],
+            "covered": false
+          },
+          {
+            "year": "2024",
             "start": 71,
             "end": 75,
             "count": 5,
@@ -15113,33 +15107,6 @@ window.__HISTORY_PATTERN_STATE__ = {
               "16",
               "19",
               "34"
-            ],
-            "covered": false
-          },
-          {
-            "year": "2024",
-            "start": 76,
-            "end": 80,
-            "count": 5,
-            "nums": [
-              "05",
-              "17",
-              "32",
-              "38",
-              "44"
-            ],
-            "covered": false
-          },
-          {
-            "year": "2024",
-            "start": 81,
-            "end": 85,
-            "count": 5,
-            "nums": [
-              "05",
-              "13",
-              "22",
-              "35"
             ],
             "covered": false
           },
@@ -15176,43 +15143,6 @@ window.__HISTORY_PATTERN_STATE__ = {
           },
           {
             "year": "2024",
-            "start": 156,
-            "end": 160,
-            "count": 10,
-            "nums": [
-              "06",
-              "20",
-              "27",
-              "30",
-              "31",
-              "40",
-              "42",
-              "43",
-              "45"
-            ],
-            "covered": false
-          },
-          {
-            "year": "2024",
-            "start": 201,
-            "end": 205,
-            "count": 10,
-            "nums": [
-              "05",
-              "15",
-              "16",
-              "25",
-              "28",
-              "29",
-              "31",
-              "40",
-              "43",
-              "45"
-            ],
-            "covered": false
-          },
-          {
-            "year": "2024",
             "start": 216,
             "end": 220,
             "count": 10,
@@ -15231,50 +15161,89 @@ window.__HISTORY_PATTERN_STATE__ = {
           },
           {
             "year": "2024",
-            "start": 251,
-            "end": 255,
+            "start": 231,
+            "end": 235,
             "count": 10,
             "nums": [
-              "14",
+              "02",
+              "07",
+              "09",
+              "11",
               "17",
-              "21",
+              "23",
+              "24",
+              "37",
+              "44"
+            ],
+            "covered": false
+          },
+          {
+            "year": "2024",
+            "start": 246,
+            "end": 250,
+            "count": 10,
+            "nums": [
+              "11",
+              "12",
+              "15",
               "22",
+              "23",
+              "24",
+              "28",
+              "29",
+              "31",
+              "32"
+            ],
+            "covered": false
+          },
+          {
+            "year": "2024",
+            "start": 281,
+            "end": 285,
+            "count": 10,
+            "nums": [
+              "07",
+              "13",
+              "16",
+              "18",
+              "21",
+              "25",
               "27",
-              "30",
-              "36",
+              "43",
+              "46",
               "47"
             ],
             "covered": false
           },
           {
             "year": "2024",
-            "start": 316,
-            "end": 320,
+            "start": 326,
+            "end": 330,
             "count": 10,
             "nums": [
-              "04",
-              "05",
               "06",
-              "12",
-              "13",
-              "21",
-              "28",
-              "41",
-              "44"
+              "11",
+              "14",
+              "16",
+              "17",
+              "19",
+              "20",
+              "23",
+              "41"
             ],
             "covered": false
           },
           {
-            "year": "2025",
-            "start": 1,
-            "end": 5,
+            "year": "2024",
+            "start": 356,
+            "end": 360,
             "count": 5,
             "nums": [
-              "07",
-              "12",
-              "22",
-              "24",
-              "30"
+              "09",
+              "14",
+              "15",
+              "21",
+              "46"
             ],
             "covered": false
           },
@@ -15294,33 +15263,35 @@ window.__HISTORY_PATTERN_STATE__ = {
           },
           {
             "year": "2025",
-            "start": 21,
-            "end": 25,
-            "count": 5,
+            "start": 26,
+            "end": 30,
+            "count": 9,
             "nums": [
-              "06",
+              "09",
+              "12",
+              "13",
+              "18",
               "25",
-              "30",
-              "33",
-              "43"
+              "38",
+              "40"
             ],
             "covered": false
           },
           {
             "year": "2025",
-            "start": 116,
-            "end": 120,
+            "start": 56,
+            "end": 60,
             "count": 10,
             "nums": [
-              "05",
-              "12",
+              "06",
+              "11",
+              "20",
               "23",
+              "24",
+              "25",
               "28",
-              "30",
-              "36",
-              "38",
-              "45",
-              "47"
+              "31",
+              "42"
             ],
             "covered": false
           },
@@ -15345,18 +15316,19 @@ window.__HISTORY_PATTERN_STATE__ = {
           },
           {
             "year": "2025",
-            "start": 181,
-            "end": 185,
+            "start": 166,
+            "end": 170,
             "count": 10,
             "nums": [
-              "05",
+              "07",
+              "09",
+              "16",
+              "20",
               "23",
-              "28",
               "33",
-              "35",
-              "42",
-              "45",
-              "48"
+              "38",
+              "41",
+              "47"
             ],
             "covered": false
           },
@@ -15380,53 +15352,18 @@ window.__HISTORY_PATTERN_STATE__ = {
           },
           {
             "year": "2025",
-            "start": 271,
-            "end": 275,
+            "start": 321,
+            "end": 325,
             "count": 10,
             "nums": [
               "04",
-              "06",
-              "14",
-              "34",
-              "36",
-              "40",
-              "44",
-              "45",
-              "47",
-              "48"
-            ],
-            "covered": false
-          },
-          {
-            "year": "2025",
-            "start": 281,
-            "end": 285,
-            "count": 10,
-            "nums": [
+              "07",
+              "09",
               "15",
-              "16",
-              "24",
+              "17",
+              "23",
+              "34",
               "40",
-              "41",
-              "45",
-              "47"
-            ],
-            "covered": false
-          },
-          {
-            "year": "2025",
-            "start": 291,
-            "end": 295,
-            "count": 10,
-            "nums": [
-              "02",
-              "05",
-              "12",
-              "18",
-              "20",
-              "24",
-              "41",
-              "44",
               "47"
             ],
             "covered": false
@@ -15486,75 +15423,36 @@ window.__HISTORY_PATTERN_STATE__ = {
           },
           {
             "year": "2026",
-            "start": 61,
-            "end": 65,
+            "start": 191,
+            "end": 195,
             "count": 10,
             "nums": [
-              "05",
-              "07",
-              "13",
+              "02",
+              "09",
+              "12",
               "18",
-              "24",
-              "28",
-              "29",
-              "38",
-              "40",
-              "48"
-            ],
-            "covered": false
-          },
-          {
-            "year": "2026",
-            "start": 81,
-            "end": 85,
-            "count": 10,
-            "nums": [
-              "05",
-              "14",
-              "16",
-              "17",
-              "19",
-              "27",
-              "38",
-              "43"
-            ],
-            "covered": false
-          },
-          {
-            "year": "2026",
-            "start": 291,
-            "end": 295,
-            "count": 10,
-            "nums": [
-              "02",
-              "05",
-              "16",
-              "17",
-              "24",
               "25",
-              "28",
-              "32",
-              "36",
-              "42"
-            ],
-            "covered": false
-          },
-          {
-            "year": "2026",
-            "start": 326,
-            "end": 330,
-            "count": 10,
-            "nums": [
-              "02",
-              "06",
-              "14",
-              "23",
               "26",
               "29",
-              "31",
-              "33",
-              "44",
-              "45"
+              "37"
+            ],
+            "covered": false
+          },
+          {
+            "year": "2026",
+            "start": 306,
+            "end": 310,
+            "count": 10,
+            "nums": [
+              "09",
+              "13",
+              "14",
+              "15",
+              "28",
+              "36",
+              "41",
+              "42",
+              "46"
             ],
             "covered": false
           },
@@ -15578,22 +15476,6 @@ window.__HISTORY_PATTERN_STATE__ = {
           },
           {
             "year": "2026",
-            "start": 346,
-            "end": 350,
-            "count": 7,
-            "nums": [
-              "02",
-              "13",
-              "17",
-              "18",
-              "19",
-              "23",
-              "48"
-            ],
-            "covered": false
-          },
-          {
-            "year": "2026",
             "start": 351,
             "end": 355,
             "count": 5,
@@ -15608,119 +15490,119 @@ window.__HISTORY_PATTERN_STATE__ = {
           }
         ],
         "total": 482,
-        "hitRate": 77.18,
+        "hitRate": 78.22,
         "currentMiss": 0,
-        "maxMiss": 5
+        "maxMiss": 4
       },
       "exact": false,
       "method": "rolling-before-window-exact-or-greedy-49c8",
       "validationMode": "rolling-before-window",
-      "computedAt": "2026-12-27 18:50:11",
+      "computedAt": "2026-12-28 23:32:00",
       "latestDraw": {
-        "issue": 361,
-        "date": "2026-12-27",
+        "issue": 362,
+        "date": "2026-12-28",
         "year": "2026",
         "balls": [
           {
             "index": 0,
-            "numberText": "05",
-            "zodiac": "虎",
+            "numberText": "11",
+            "zodiac": "猴",
             "color": "green",
             "colorName": "绿"
           },
           {
             "index": 1,
-            "numberText": "31",
-            "zodiac": "鼠",
-            "color": "blue",
-            "colorName": "蓝"
+            "numberText": "22",
+            "zodiac": "鸡",
+            "color": "green",
+            "colorName": "绿"
           },
           {
             "index": 2,
-            "numberText": "24",
-            "zodiac": "羊",
+            "numberText": "08",
+            "zodiac": "猪",
             "color": "red",
             "colorName": "红"
           },
           {
             "index": 3,
-            "numberText": "06",
+            "numberText": "42",
             "zodiac": "牛",
-            "color": "green",
-            "colorName": "绿"
+            "color": "blue",
+            "colorName": "蓝"
           },
           {
             "index": 4,
-            "numberText": "17",
-            "zodiac": "虎",
+            "numberText": "03",
+            "zodiac": "龙",
+            "color": "blue",
+            "colorName": "蓝"
+          },
+          {
+            "index": 5,
+            "numberText": "16",
+            "zodiac": "兔",
             "color": "green",
             "colorName": "绿"
           },
           {
-            "index": 5,
-            "numberText": "12",
-            "zodiac": "羊",
-            "color": "red",
-            "colorName": "红"
-          },
-          {
             "index": 6,
-            "numberText": "30",
-            "zodiac": "牛",
-            "color": "red",
-            "colorName": "红"
+            "numberText": "49",
+            "zodiac": "马",
+            "color": "green",
+            "colorName": "绿"
           }
         ],
         "regular": [
           {
             "index": 0,
-            "numberText": "05",
-            "zodiac": "虎",
+            "numberText": "11",
+            "zodiac": "猴",
             "color": "green",
             "colorName": "绿"
           },
           {
             "index": 1,
-            "numberText": "31",
-            "zodiac": "鼠",
-            "color": "blue",
-            "colorName": "蓝"
+            "numberText": "22",
+            "zodiac": "鸡",
+            "color": "green",
+            "colorName": "绿"
           },
           {
             "index": 2,
-            "numberText": "24",
-            "zodiac": "羊",
+            "numberText": "08",
+            "zodiac": "猪",
             "color": "red",
             "colorName": "红"
           },
           {
             "index": 3,
-            "numberText": "06",
+            "numberText": "42",
             "zodiac": "牛",
-            "color": "green",
-            "colorName": "绿"
+            "color": "blue",
+            "colorName": "蓝"
           },
           {
             "index": 4,
-            "numberText": "17",
-            "zodiac": "虎",
-            "color": "green",
-            "colorName": "绿"
+            "numberText": "03",
+            "zodiac": "龙",
+            "color": "blue",
+            "colorName": "蓝"
           },
           {
             "index": 5,
-            "numberText": "12",
-            "zodiac": "羊",
-            "color": "red",
-            "colorName": "红"
+            "numberText": "16",
+            "zodiac": "兔",
+            "color": "green",
+            "colorName": "绿"
           }
         ],
         "special": {
           "index": 6,
-          "numberText": "30",
-          "zodiac": "牛",
-          "color": "red",
-          "colorName": "红"
+          "numberText": "49",
+          "zodiac": "马",
+          "color": "green",
+          "colorName": "绿"
         }
       },
       "yearPools": [
@@ -15728,18 +15610,18 @@ window.__HISTORY_PATTERN_STATE__ = {
           "year": "2026",
           "pool": [
             "01",
-            "38",
-            "24",
-            "18",
-            "10",
-            "20",
             "08",
-            "09"
+            "10",
+            "17",
+            "24",
+            "26",
+            "37",
+            "38"
           ],
           "exact": false,
-          "covered": 52,
+          "covered": 53,
           "total": 72,
-          "hitRate": 72.22,
+          "hitRate": 73.61,
           "currentMiss": 1,
           "maxMiss": 2
         },
@@ -15862,18 +15744,18 @@ window.__HISTORY_PATTERN_STATE__ = {
         "year": "2026",
         "start": 361,
         "end": 365,
-        "count": 1,
+        "count": 2,
         "expected": 5,
-        "covered": false,
+        "covered": true,
         "pool": [
           "39",
           "49",
           "10",
           "01",
-          "46",
-          "11",
           "08",
-          "09"
+          "05",
+          "45",
+          "30"
         ],
         "poolBasis": "before-current-window",
         "displayMode": "active-window",
@@ -15884,20 +15766,47 @@ window.__HISTORY_PATTERN_STATE__ = {
             "49",
             "10",
             "01",
-            "46",
-            "11",
             "08",
-            "09"
+            "05",
+            "45",
+            "30"
           ],
-          "covered": false,
-          "hits": []
+          "covered": true,
+          "hits": [
+            {
+              "issue": 361,
+              "date": "2026-12-27",
+              "num": "30"
+            },
+            {
+              "issue": 362,
+              "date": "2026-12-28",
+              "num": "49"
+            }
+          ]
         },
-        "hits": [],
+        "hits": [
+          {
+            "issue": 361,
+            "date": "2026-12-27",
+            "num": "30"
+          },
+          {
+            "issue": 362,
+            "date": "2026-12-28",
+            "num": "49"
+          }
+        ],
         "draws": [
           {
             "issue": 361,
             "date": "2026-12-27",
             "num": "30"
+          },
+          {
+            "issue": 362,
+            "date": "2026-12-28",
+            "num": "49"
           }
         ]
       },
@@ -29815,9 +29724,10 @@ window.__HISTORY_PATTERN_STATE__ = {
           "year": "2026",
           "start": 346,
           "end": 350,
-          "count": 7,
+          "count": 8,
           "nums": [
             "02",
+            "08",
             "13",
             "17",
             "18",
@@ -29836,8 +29746,10 @@ window.__HISTORY_PATTERN_STATE__ = {
             "05"
           ],
           "poolBasis": "before-window",
-          "covered": false,
-          "hits": []
+          "covered": true,
+          "hits": [
+            "08"
+          ]
         },
         {
           "year": "2026",
@@ -29856,10 +29768,10 @@ window.__HISTORY_PATTERN_STATE__ = {
             "49",
             "10",
             "01",
-            "46",
             "08",
-            "45",
-            "05"
+            "05",
+            "14",
+            "30"
           ],
           "poolBasis": "before-window",
           "covered": false,
@@ -29882,16 +29794,14 @@ window.__HISTORY_PATTERN_STATE__ = {
             "49",
             "10",
             "01",
-            "46",
             "08",
-            "45",
-            "05"
+            "05",
+            "14",
+            "30"
           ],
           "poolBasis": "before-window",
-          "covered": true,
-          "hits": [
-            "45"
-          ]
+          "covered": false,
+          "hits": []
         }
       ],
       "windows": [
@@ -43808,9 +43718,10 @@ window.__HISTORY_PATTERN_STATE__ = {
           "year": "2026",
           "start": 346,
           "end": 350,
-          "count": 7,
+          "count": 8,
           "nums": [
             "02",
+            "08",
             "13",
             "17",
             "18",
@@ -43829,8 +43740,10 @@ window.__HISTORY_PATTERN_STATE__ = {
             "05"
           ],
           "poolBasis": "before-window",
-          "covered": false,
-          "hits": []
+          "covered": true,
+          "hits": [
+            "08"
+          ]
         },
         {
           "year": "2026",
@@ -43849,10 +43762,10 @@ window.__HISTORY_PATTERN_STATE__ = {
             "49",
             "10",
             "01",
-            "46",
             "08",
-            "45",
-            "05"
+            "05",
+            "14",
+            "30"
           ],
           "poolBasis": "before-window",
           "covered": false,
@@ -43875,16 +43788,14 @@ window.__HISTORY_PATTERN_STATE__ = {
             "49",
             "10",
             "01",
-            "46",
             "08",
-            "45",
-            "05"
+            "05",
+            "14",
+            "30"
           ],
           "poolBasis": "before-window",
-          "covered": true,
-          "hits": [
-            "45"
-          ]
+          "covered": false,
+          "hits": []
         }
       ],
       "covered": 329,
@@ -47893,34 +47804,6 @@ window.__HISTORY_PATTERN_STATE__ = {
         },
         {
           "year": "2026",
-          "start": 346,
-          "end": 350,
-          "count": 7,
-          "nums": [
-            "02",
-            "13",
-            "17",
-            "18",
-            "19",
-            "23",
-            "48"
-          ],
-          "pool": [
-            "39",
-            "49",
-            "10",
-            "01",
-            "46",
-            "08",
-            "45",
-            "05"
-          ],
-          "poolBasis": "before-window",
-          "covered": false,
-          "hits": []
-        },
-        {
-          "year": "2026",
           "start": 351,
           "end": 355,
           "count": 5,
@@ -47936,10 +47819,36 @@ window.__HISTORY_PATTERN_STATE__ = {
             "49",
             "10",
             "01",
-            "46",
             "08",
-            "45",
-            "05"
+            "05",
+            "14",
+            "30"
+          ],
+          "poolBasis": "before-window",
+          "covered": false,
+          "hits": []
+        },
+        {
+          "year": "2026",
+          "start": 356,
+          "end": 360,
+          "count": 5,
+          "nums": [
+            "11",
+            "17",
+            "20",
+            "40",
+            "45"
+          ],
+          "pool": [
+            "39",
+            "49",
+            "10",
+            "01",
+            "08",
+            "05",
+            "14",
+            "30"
           ],
           "poolBasis": "before-window",
           "covered": false,
@@ -47948,7 +47857,7 @@ window.__HISTORY_PATTERN_STATE__ = {
       ],
       "total": 482,
       "hitRate": 68.26,
-      "currentMiss": 0,
+      "currentMiss": 2,
       "maxMiss": 5
     },
     {
@@ -48362,7 +48271,7 @@ window.__HISTORY_PATTERN_STATE__ = {
       "exact": true,
       "method": "rolling-before-window-exact-or-greedy-49c8",
       "validationMode": "rolling-before-window",
-      "computedAt": "2026-12-27 18:50:11",
+      "computedAt": "2026-12-28 23:32:00",
       "latestDraw": {
         "issue": 137,
         "date": "2026-12-27",
@@ -53015,7 +52924,7 @@ window.__HISTORY_PATTERN_STATE__ = {
       "exact": false,
       "method": "rolling-before-window-exact-or-greedy-49c8",
       "validationMode": "rolling-before-window",
-      "computedAt": "2026-12-27 18:50:11",
+      "computedAt": "2026-12-28 23:32:00",
       "latestDraw": {
         "issue": 137,
         "date": "2026-12-27",
