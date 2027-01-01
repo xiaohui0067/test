@@ -1,12 +1,12 @@
 window.__THREE_COMPOUND_STATE__ = {
-  "generatedAt": "2027-01-01 21:02:27",
+  "generatedAt": "2027-01-01 21:16:35",
   "items": [
     {
       "source": "am",
       "year": "2027",
       "latestIssue": 1,
-      "computedAt": "2027-01-01 21:02:27",
-      "status": "changed",
+      "computedAt": "2027-01-01 21:16:35",
+      "status": "cached",
       "pools": [
         {
           "poolSize": 5,
@@ -45,7 +45,7 @@ window.__THREE_COMPOUND_STATE__ = {
           "healthStatus": "normal-observe",
           "healthReason": "compound-window-stable",
           "computedBy": "python-local-search",
-          "status": "initial",
+          "status": "cached",
           "changeTime": "2027-01-01 21:02:27",
           "changeHistory": [
             {
@@ -117,7 +117,7 @@ window.__THREE_COMPOUND_STATE__ = {
           "healthStatus": "normal-observe",
           "healthReason": "compound-window-stable",
           "computedBy": "python-local-search",
-          "status": "initial",
+          "status": "cached",
           "changeTime": "2027-01-01 21:02:27",
           "changeHistory": [
             {
@@ -193,7 +193,7 @@ window.__THREE_COMPOUND_STATE__ = {
           "healthStatus": "normal-observe",
           "healthReason": "compound-window-stable",
           "computedBy": "python-local-search",
-          "status": "initial",
+          "status": "cached",
           "changeTime": "2027-01-01 21:02:27",
           "changeHistory": [
             {
@@ -273,7 +273,7 @@ window.__THREE_COMPOUND_STATE__ = {
           "healthStatus": "normal-observe",
           "healthReason": "compound-window-stable",
           "computedBy": "python-local-search",
-          "status": "initial",
+          "status": "cached",
           "changeTime": "2027-01-01 21:02:27",
           "changeHistory": [
             {
@@ -2035,7 +2035,7 @@ window.__THREE_COMPOUND_STATE__ = {
             "05"
           ],
           "computedBy": "python-local-search",
-          "status": "initial",
+          "status": "cached",
           "changeTime": "2027-01-01 21:02:27",
           "changeHistory": [
             {
@@ -4149,7 +4149,7 @@ window.__THREE_COMPOUND_STATE__ = {
             "06"
           ],
           "computedBy": "python-local-search",
-          "status": "initial",
+          "status": "cached",
           "changeTime": "2027-01-01 21:02:27",
           "changeHistory": [
             {
@@ -6754,7 +6754,7 @@ window.__THREE_COMPOUND_STATE__ = {
             "07"
           ],
           "computedBy": "python-local-search",
-          "status": "initial",
+          "status": "cached",
           "changeTime": "2027-01-01 21:02:27",
           "changeHistory": [
             {
@@ -10185,7 +10185,7 @@ window.__THREE_COMPOUND_STATE__ = {
             "08"
           ],
           "computedBy": "python-local-search",
-          "status": "initial",
+          "status": "cached",
           "changeTime": "2027-01-01 21:02:27",
           "changeHistory": [
             {
@@ -10230,7 +10230,7 @@ window.__THREE_COMPOUND_STATE__ = {
       "source": "hk",
       "year": "2026",
       "latestIssue": 137,
-      "computedAt": "2027-01-01 21:02:27",
+      "computedAt": "2027-01-01 21:16:35",
       "status": "cached",
       "pools": [
         {
